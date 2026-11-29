@@ -1,7 +1,14 @@
 [
   {
-    "id": "1795846048932",
-    "date": "2026-11-28T06:07:28.932Z",
+    "id": "1795930026940",
+    "date": "2026-11-29T05:27:06.940Z",
+    "title": "Daily Update: 25 repos curated",
+    "summary": "Top languages today: Python, TypeScript, Shell, JavaScript, HTML. Rising star: Claude-BugHunter.",
+    "type": "update"
+  },
+  {
+    "id": "1795846050420",
+    "date": "2026-11-28T06:07:30.420Z",
     "title": "Daily Update: 25 repos curated",
     "summary": "Top languages today: Python, TypeScript, Shell, JavaScript, C++. Rising star: Claude-BugHunter.",
     "type": "update"
@@ -130,13 +137,6 @@
     "date": "2026-11-10T05:49:49.543Z",
     "title": "Daily Update: 25 repos curated",
     "summary": "Top languages today: Python, TypeScript, Rust, Shell, C++. Rising star: sherlock.",
-    "type": "update"
-  },
-  {
-    "id": "1794198516361",
-    "date": "2026-11-09T04:28:36.361Z",
-    "title": "Daily Update: 25 repos curated",
-    "summary": "Top languages today: Rust, TypeScript, Python, JavaScript, Shell. Rising star: sherlock.",
     "type": "update"
   }
 ]

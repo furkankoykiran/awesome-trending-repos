@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T06:07:30.483Z",
+  "generatedAt": "2026-11-29T05:27:08.838Z",
   "firstDate": "2026-03-17",
-  "lastDate": "2026-11-28",
-  "days": 257,
-  "uniqueRepos": 981,
-  "latestTotalStars": 2713218,
+  "lastDate": "2026-11-29",
+  "days": 258,
+  "uniqueRepos": 982,
+  "latestTotalStars": 2591563,
   "series": [
     {
       "date": "2026-03-17",
@@ -1804,6 +1804,13 @@
       "totalStars": 2713218,
       "totalGrowth": 14324,
       "topLanguage": "Python"
+    },
+    {
+      "date": "2026-11-29",
+      "repos": 25,
+      "totalStars": 2591563,
+      "totalGrowth": 12675,
+      "topLanguage": "Python"
     }
   ],
   "topRepos": [
@@ -1812,12 +1819,12 @@
       "owner": "obra",
       "name": "superpowers",
       "language": "Shell",
-      "appearances": 218,
+      "appearances": 219,
       "firstDate": "2026-03-17",
-      "lastDate": "2026-11-28",
+      "lastDate": "2026-11-29",
       "starsFirst": 90406,
-      "starsLast": 328484,
-      "starGrowth": 238078,
+      "starsLast": 329266,
+      "starGrowth": 238860,
       "points": [
         {
           "date": "2026-03-17",
@@ -2690,6 +2697,10 @@
         {
           "date": "2026-11-28",
           "stars": 328484
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 329266
         }
       ]
     },
@@ -2698,12 +2709,12 @@
       "owner": "mattpocock",
       "name": "skills",
       "language": "Shell",
-      "appearances": 176,
+      "appearances": 177,
       "firstDate": "2026-04-05",
-      "lastDate": "2026-11-28",
+      "lastDate": "2026-11-29",
       "starsFirst": 11950,
-      "starsLast": 334380,
-      "starGrowth": 322430,
+      "starsLast": 334936,
+      "starGrowth": 322986,
       "points": [
         {
           "date": "2026-04-05",
@@ -3408,6 +3419,10 @@
         {
           "date": "2026-11-28",
           "stars": 334380
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 334936
         }
       ]
     },
@@ -3416,12 +3431,12 @@
       "owner": "affaan-m",
       "name": "ECC",
       "language": "JavaScript",
-      "appearances": 99,
+      "appearances": 100,
       "firstDate": "2026-05-26",
-      "lastDate": "2026-11-28",
+      "lastDate": "2026-11-29",
       "starsFirst": 192345,
-      "starsLast": 311993,
-      "starGrowth": 119648,
+      "starsLast": 312593,
+      "starGrowth": 120248,
       "points": [
         {
           "date": "2026-05-26",
@@ -3818,6 +3833,10 @@
         {
           "date": "2026-11-28",
           "stars": 311993
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 312593
         }
       ]
     },
@@ -7126,6 +7145,15 @@
       "obra/superpowers": 328484,
       "mattpocock/skills": 334380,
       "affaan-m/ECC": 311993,
+      "msitarzewski/agency-agents": null,
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
+    },
+    {
+      "date": "2026-11-29",
+      "obra/superpowers": 329266,
+      "mattpocock/skills": 334936,
+      "affaan-m/ECC": 312593,
       "msitarzewski/agency-agents": null,
       "pbakaus/impeccable": null,
       "addyosmani/agent-skills": null
