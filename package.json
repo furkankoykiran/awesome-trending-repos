@@ -14,7 +14,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node scripts/prerender.js && node scripts/verify-build.js",
+    "build": "vite build --configLoader runner && vite build --ssr src/entry-server.jsx --outDir .ssr --configLoader runner && node scripts/prerender.js && node scripts/verify-build.js",
     "preview": "vite preview --base /awesome-trending-repos/",
     "update": "node scripts/update.js",
     "verify": "node scripts/verify-build.js",
