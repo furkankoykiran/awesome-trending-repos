@@ -1,7 +1,392 @@
 {
   "snapshots": [
     {
-      "date": "2026-11-29T05:27:06.940Z",
+      "date": "2026-11-30T05:58:35.115Z",
+      "repos": [
+        {
+          "owner": "elementalsouls",
+          "name": "Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "language": "Python",
+          "stars": 28938,
+          "forks": 2972,
+          "starsToday": 1221,
+          "growth": 1221,
+          "rank": 1,
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "fetchedAt": "2026-11-30T05:58:36.748Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "obra",
+          "name": "superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 330058,
+          "forks": 29412,
+          "starsToday": 826,
+          "growth": 826,
+          "rank": 1,
+          "url": "https://github.com/obra/superpowers",
+          "fetchedAt": "2026-11-30T05:58:36.795Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mattpocock",
+          "name": "skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 335747,
+          "forks": 28276,
+          "starsToday": 749,
+          "growth": 749,
+          "rank": 9,
+          "url": "https://github.com/mattpocock/skills",
+          "fetchedAt": "2026-11-30T05:58:36.796Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mjmirza",
+          "name": "app-store-compliance",
+          "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "language": "Shell",
+          "stars": 9302,
+          "forks": 767,
+          "starsToday": 715,
+          "growth": 715,
+          "rank": 2,
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "fetchedAt": "2026-11-30T05:58:36.795Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "firecrawl",
+          "name": "firecrawl",
+          "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+          "language": "TypeScript",
+          "stars": 213136,
+          "forks": 11326,
+          "starsToday": 655,
+          "growth": 655,
+          "rank": 2,
+          "url": "https://github.com/firecrawl/firecrawl",
+          "fetchedAt": "2026-11-30T05:58:36.825Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "DietrichGebert",
+          "name": "ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars": 201621,
+          "forks": 11497,
+          "starsToday": 638,
+          "growth": 638,
+          "rank": 8,
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "fetchedAt": "2026-11-30T05:58:36.490Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "HKUDS",
+          "name": "CLI-Anything",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "language": "Python",
+          "stars": 68363,
+          "forks": 6351,
+          "starsToday": 622,
+          "growth": 622,
+          "rank": 2,
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "fetchedAt": "2026-11-30T05:58:36.748Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "XiaoYouChR",
+          "name": "Ghost-Downloader-3",
+          "description": "The only downloader you need. 下载器的集大成者。",
+          "language": "Python",
+          "stars": 21344,
+          "forks": 1444,
+          "starsToday": 614,
+          "growth": 614,
+          "rank": 6,
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "fetchedAt": "2026-11-30T05:58:36.748Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "zhouxiaoka",
+          "name": "autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "language": "Python",
+          "stars": 18869,
+          "forks": 2697,
+          "starsToday": 557,
+          "growth": 557,
+          "rank": 7,
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "fetchedAt": "2026-11-30T05:58:36.749Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mvanhorn",
+          "name": "last30days-skill",
+          "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "language": "Python",
+          "stars": 77668,
+          "forks": 6969,
+          "starsToday": 552,
+          "growth": 552,
+          "rank": 4,
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "fetchedAt": "2026-11-30T05:58:36.748Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "affaan-m",
+          "name": "ECC",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "language": "JavaScript",
+          "stars": 313133,
+          "forks": 45978,
+          "starsToday": 547,
+          "growth": 547,
+          "rank": 1,
+          "url": "https://github.com/affaan-m/ECC",
+          "fetchedAt": "2026-11-30T05:58:36.488Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "cathrynlavery",
+          "name": "diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "stars": 75660,
+          "forks": 5203,
+          "starsToday": 530,
+          "growth": 530,
+          "rank": 1,
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "fetchedAt": "2026-11-30T05:58:36.297Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "toeverything",
+          "name": "AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "stars": 80476,
+          "forks": 6005,
+          "starsToday": 458,
+          "growth": 458,
+          "rank": 4,
+          "url": "https://github.com/toeverything/AFFiNE",
+          "fetchedAt": "2026-11-30T05:58:36.826Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "jingyaogong",
+          "name": "minimind",
+          "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "language": "Python",
+          "stars": 73150,
+          "forks": 9661,
+          "starsToday": 353,
+          "growth": 353,
+          "rank": 3,
+          "url": "https://github.com/jingyaogong/minimind",
+          "fetchedAt": "2026-11-30T05:58:36.748Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "google-labs-code",
+          "name": "stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "stars": 14471,
+          "forks": 1760,
+          "starsToday": 332,
+          "growth": 332,
+          "rank": 3,
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "fetchedAt": "2026-11-30T05:58:36.826Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Tracer-Cloud",
+          "name": "opensre",
+          "description": "The open-source agent for CI/CD reliability.",
+          "language": "Python",
+          "stars": 16780,
+          "forks": 2276,
+          "starsToday": 309,
+          "growth": 309,
+          "rank": 5,
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "fetchedAt": "2026-11-30T05:58:36.748Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "github",
+          "name": "spec-kit",
+          "description": "💫 Toolkit to help you get started with SDD or any other process!",
+          "language": "Python",
+          "stars": 152978,
+          "forks": 13742,
+          "starsToday": 284,
+          "growth": 284,
+          "rank": 19,
+          "url": "https://github.com/github/spec-kit",
+          "fetchedAt": "2026-11-30T05:58:36.750Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "p-e-w",
+          "name": "heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "language": "Python",
+          "stars": 43969,
+          "forks": 6266,
+          "starsToday": 265,
+          "growth": 265,
+          "rank": 18,
+          "url": "https://github.com/p-e-w/heretic",
+          "fetchedAt": "2026-11-30T05:58:36.750Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "boykopovar",
+          "name": "AnyPS5",
+          "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+          "language": "C++",
+          "stars": 63328,
+          "forks": 6193,
+          "starsToday": 232,
+          "growth": 232,
+          "rank": 2,
+          "url": "https://github.com/boykopovar/AnyPS5",
+          "fetchedAt": "2026-11-30T05:58:36.527Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "anomalyco",
+          "name": "opencode",
+          "description": "The open source coding agent.",
+          "language": "TypeScript",
+          "stars": 230065,
+          "forks": 31363,
+          "starsToday": 230,
+          "growth": 230,
+          "rank": 17,
+          "url": "https://github.com/anomalyco/opencode",
+          "fetchedAt": "2026-11-30T05:58:36.847Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "earendil-works",
+          "name": "pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "stars": 124762,
+          "forks": 16141,
+          "starsToday": 192,
+          "growth": 192,
+          "rank": 18,
+          "url": "https://github.com/earendil-works/pi",
+          "fetchedAt": "2026-11-30T05:58:36.847Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "cursor",
+          "name": "plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 20441,
+          "forks": 2388,
+          "starsToday": 175,
+          "growth": 175,
+          "rank": 1,
+          "url": "https://github.com/cursor/plugins",
+          "fetchedAt": "2026-11-30T05:58:36.825Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "hieunc229",
+          "name": "mailflare",
+          "description": "Email for professionals and teams",
+          "language": "TypeScript",
+          "stars": 8055,
+          "forks": 1452,
+          "starsToday": 149,
+          "growth": 149,
+          "rank": 10,
+          "url": "https://github.com/hieunc229/mailflare",
+          "fetchedAt": "2026-11-30T05:58:36.826Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "phone-harness",
+          "name": "phone-harness",
+          "description": "let your agent control your phone",
+          "language": "Python",
+          "stars": 6472,
+          "forks": 684,
+          "starsToday": 140,
+          "growth": 140,
+          "rank": 20,
+          "url": "https://github.com/phone-harness/phone-harness",
+          "fetchedAt": "2026-11-30T05:58:36.750Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "microsoft",
+          "name": "markitdown",
+          "description": "Python tool for converting files and office documents to Markdown.",
+          "language": "Python",
+          "stars": 199033,
+          "forks": 15123,
+          "starsToday": 132,
+          "growth": 132,
+          "rank": 11,
+          "url": "https://github.com/microsoft/markitdown",
+          "fetchedAt": "2026-11-30T05:58:36.749Z",
+          "source": "github-trending"
+        }
+      ],
+      "insights": {
+        "risingStar": {
+          "owner": "elementalsouls",
+          "name": "Claude-BugHunter",
+          "growth": 1221
+        },
+        "topLanguages": [
+          {
+            "language": "Python",
+            "count": 11
+          },
+          {
+            "language": "TypeScript",
+            "count": 7
+          },
+          {
+            "language": "Shell",
+            "count": 3
+          },
+          {
+            "language": "JavaScript",
+            "count": 2
+          },
+          {
+            "language": "HTML",
+            "count": 1
+          }
+        ],
+        "totalStars": 2727819
+      }
+    },
+    {
+      "date": "2026-11-29T05:27:08.779Z",
       "repos": [
         {
           "owner": "elementalsouls",
@@ -99331,5 +99716,5 @@
       }
     }
   ],
-  "lastUpdate": "2026-11-29T05:27:06.940Z"
+  "lastUpdate": "2026-11-30T05:58:35.115Z"
 }
