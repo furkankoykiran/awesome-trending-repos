@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T06:00:10.694Z",
+  "generatedAt": "2026-12-08T09:41:36.282Z",
   "firstDate": "2026-03-17",
-  "lastDate": "2026-12-07",
-  "days": 266,
-  "uniqueRepos": 998,
-  "latestTotalStars": 1409229,
+  "lastDate": "2026-12-08",
+  "days": 267,
+  "uniqueRepos": 1002,
+  "latestTotalStars": 1530626,
   "series": [
     {
       "date": "2026-03-17",
@@ -1867,6 +1867,13 @@
       "totalStars": 1409229,
       "totalGrowth": 13147,
       "topLanguage": "TypeScript"
+    },
+    {
+      "date": "2026-12-08",
+      "repos": 25,
+      "totalStars": 1530626,
+      "totalGrowth": 15580,
+      "topLanguage": "Python"
     }
   ],
   "topRepos": [
@@ -2793,12 +2800,12 @@
       "owner": "mattpocock",
       "name": "skills",
       "language": "Shell",
-      "appearances": 185,
+      "appearances": 186,
       "firstDate": "2026-04-05",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-08",
       "starsFirst": 11950,
-      "starsLast": 341445,
-      "starGrowth": 329495,
+      "starsLast": 342416,
+      "starGrowth": 330466,
       "points": [
         {
           "date": "2026-04-05",
@@ -3539,6 +3546,10 @@
         {
           "date": "2026-12-07",
           "stars": 341445
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 342416
         }
       ]
     },
@@ -7377,6 +7388,15 @@
       "date": "2026-12-07",
       "obra/superpowers": null,
       "mattpocock/skills": 341445,
+      "affaan-m/ECC": null,
+      "msitarzewski/agency-agents": null,
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
+    },
+    {
+      "date": "2026-12-08",
+      "obra/superpowers": null,
+      "mattpocock/skills": 342416,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
       "pbakaus/impeccable": null,

@@ -1,7 +1,392 @@
 {
   "snapshots": [
     {
-      "date": "2026-12-07T06:00:08.911Z",
+      "date": "2026-12-08T09:41:34.495Z",
+      "repos": [
+        {
+          "owner": "Niko1221",
+          "name": "Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars": 57056,
+          "forks": 6611,
+          "starsToday": 2852,
+          "growth": 2852,
+          "rank": 1,
+          "url": "https://github.com/Niko1221/Strata",
+          "fetchedAt": "2026-12-08T09:41:35.815Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "thesysdev",
+          "name": "openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "stars": 21076,
+          "forks": 1650,
+          "starsToday": 1306,
+          "growth": 1306,
+          "rank": 1,
+          "url": "https://github.com/thesysdev/openui",
+          "fetchedAt": "2026-12-08T09:41:35.864Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "RinDig",
+          "name": "icm-architect",
+          "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "language": "Python",
+          "stars": 9459,
+          "forks": 885,
+          "starsToday": 1293,
+          "growth": 1293,
+          "rank": 1,
+          "url": "https://github.com/RinDig/icm-architect",
+          "fetchedAt": "2026-12-08T09:41:35.725Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "magnitudedev",
+          "name": "magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "stars": 12282,
+          "forks": 1012,
+          "starsToday": 1026,
+          "growth": 1026,
+          "rank": 1,
+          "url": "https://github.com/magnitudedev/magnitude",
+          "fetchedAt": "2026-12-08T09:41:35.529Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mattpocock",
+          "name": "skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 342416,
+          "forks": 29080,
+          "starsToday": 808,
+          "growth": 808,
+          "rank": 11,
+          "url": "https://github.com/mattpocock/skills",
+          "fetchedAt": "2026-12-08T09:41:35.948Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "andrewyng",
+          "name": "openworker",
+          "description": "",
+          "language": "Python",
+          "stars": 21980,
+          "forks": 3258,
+          "starsToday": 720,
+          "growth": 720,
+          "rank": 6,
+          "url": "https://github.com/andrewyng/openworker",
+          "fetchedAt": "2026-12-08T09:41:35.726Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "tt-a1i",
+          "name": "archify",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "language": "JavaScript",
+          "stars": 106006,
+          "forks": 7325,
+          "starsToday": 712,
+          "growth": 712,
+          "rank": 2,
+          "url": "https://github.com/tt-a1i/archify",
+          "fetchedAt": "2026-12-08T09:41:35.888Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "BitterSecurity",
+          "name": "Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 8823,
+          "forks": 1777,
+          "starsToday": 684,
+          "growth": 684,
+          "rank": 4,
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "fetchedAt": "2026-12-08T09:41:35.725Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Infisical",
+          "name": "infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "stars": 33256,
+          "forks": 2948,
+          "starsToday": 582,
+          "growth": 582,
+          "rank": 2,
+          "url": "https://github.com/Infisical/infisical",
+          "fetchedAt": "2026-12-08T09:41:35.864Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "bitcoin",
+          "name": "bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "stars": 92170,
+          "forks": 39891,
+          "starsToday": 573,
+          "growth": 573,
+          "rank": 2,
+          "url": "https://github.com/bitcoin/bitcoin",
+          "fetchedAt": "2026-12-08T09:41:35.815Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "jesdga95",
+          "name": "basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "stars": 4299,
+          "forks": 825,
+          "starsToday": 523,
+          "growth": 523,
+          "rank": 3,
+          "url": "https://github.com/jesdga95/basalt",
+          "fetchedAt": "2026-12-08T09:41:35.815Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "unslothai",
+          "name": "unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "stars": 82313,
+          "forks": 7909,
+          "starsToday": 483,
+          "growth": 483,
+          "rank": 2,
+          "url": "https://github.com/unslothai/unsloth",
+          "fetchedAt": "2026-12-08T09:41:35.725Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "ChromeDevTools",
+          "name": "chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "language": "TypeScript",
+          "stars": 61946,
+          "forks": 5234,
+          "starsToday": 432,
+          "growth": 432,
+          "rank": 3,
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "fetchedAt": "2026-12-08T09:41:35.864Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "ArnasDon",
+          "name": "wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "stars": 3873,
+          "forks": 7635,
+          "starsToday": 376,
+          "growth": 376,
+          "rank": 16,
+          "url": "https://github.com/ArnasDon/wacrm",
+          "fetchedAt": "2026-12-08T09:41:35.866Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "trycua",
+          "name": "cua",
+          "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+          "language": "Rust",
+          "stars": 35032,
+          "forks": 2630,
+          "starsToday": 342,
+          "growth": 342,
+          "rank": 4,
+          "url": "https://github.com/trycua/cua",
+          "fetchedAt": "2026-12-08T09:41:35.530Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "langbot-app",
+          "name": "LangBot",
+          "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "language": "Python",
+          "stars": 19978,
+          "forks": 1871,
+          "starsToday": 338,
+          "growth": 338,
+          "rank": 17,
+          "url": "https://github.com/langbot-app/LangBot",
+          "fetchedAt": "2026-12-08T09:41:35.727Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "ayghri",
+          "name": "i-have-adhd",
+          "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+          "language": "Python",
+          "stars": 65379,
+          "forks": 3849,
+          "starsToday": 337,
+          "growth": 337,
+          "rank": 5,
+          "url": "https://github.com/ayghri/i-have-adhd",
+          "fetchedAt": "2026-12-08T09:41:35.725Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "obsidianmd",
+          "name": "obsidian-skills",
+          "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+          "language": "Shell",
+          "stars": 57262,
+          "forks": 4022,
+          "starsToday": 324,
+          "growth": 324,
+          "rank": 7,
+          "url": "https://github.com/obsidianmd/obsidian-skills",
+          "fetchedAt": "2026-12-08T09:41:35.947Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "datawhalechina",
+          "name": "hello-agents",
+          "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+          "language": "Python",
+          "stars": 89358,
+          "forks": 11164,
+          "starsToday": 309,
+          "growth": 309,
+          "rank": 14,
+          "url": "https://github.com/datawhalechina/hello-agents",
+          "fetchedAt": "2026-12-08T09:41:35.727Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "jundot",
+          "name": "omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "stars": 25089,
+          "forks": 2581,
+          "starsToday": 305,
+          "growth": 305,
+          "rank": 3,
+          "url": "https://github.com/jundot/omlx",
+          "fetchedAt": "2026-12-08T09:41:35.725Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "flectar",
+          "name": "mail",
+          "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+          "language": "Rust",
+          "stars": 3381,
+          "forks": 300,
+          "starsToday": 270,
+          "growth": 270,
+          "rank": 2,
+          "url": "https://github.com/flectar/mail",
+          "fetchedAt": "2026-12-08T09:41:35.529Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "yt-dlp",
+          "name": "yt-dlp",
+          "description": "A feature-rich command-line audio/video downloader",
+          "language": "Python",
+          "stars": 213813,
+          "forks": 19022,
+          "starsToday": 259,
+          "growth": 259,
+          "rank": 16,
+          "url": "https://github.com/yt-dlp/yt-dlp",
+          "fetchedAt": "2026-12-08T09:41:35.727Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "dmtrKovalenko",
+          "name": "fframes",
+          "description": "programmatic video rendering framework that is actually fast",
+          "language": "Rust",
+          "stars": 6391,
+          "forks": 201,
+          "starsToday": 252,
+          "growth": 252,
+          "rank": 8,
+          "url": "https://github.com/dmtrKovalenko/fframes",
+          "fetchedAt": "2026-12-08T09:41:35.531Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "coreyhaines31",
+          "name": "marketingskills",
+          "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+          "language": "JavaScript",
+          "stars": 65099,
+          "forks": 9665,
+          "starsToday": 242,
+          "growth": 242,
+          "rank": 5,
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "fetchedAt": "2026-12-08T09:41:35.889Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "cheaper-inference",
+          "name": "OmniRoute",
+          "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "language": "TypeScript",
+          "stars": 92889,
+          "forks": 14677,
+          "starsToday": 232,
+          "growth": 232,
+          "rank": 10,
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "fetchedAt": "2026-12-08T09:41:35.865Z",
+          "source": "github-trending"
+        }
+      ],
+      "insights": {
+        "risingStar": {
+          "owner": "Niko1221",
+          "name": "Strata",
+          "growth": 2852
+        },
+        "topLanguages": [
+          {
+            "language": "Python",
+            "count": 9
+          },
+          {
+            "language": "TypeScript",
+            "count": 5
+          },
+          {
+            "language": "Rust",
+            "count": 4
+          },
+          {
+            "language": "C++",
+            "count": 3
+          },
+          {
+            "language": "Shell",
+            "count": 2
+          }
+        ],
+        "totalStars": 1530626
+      }
+    },
+    {
+      "date": "2026-12-07T06:00:10.155Z",
       "repos": [
         {
           "owner": "RinDig",
@@ -102411,5 +102796,5 @@
       }
     }
   ],
-  "lastUpdate": "2026-12-07T06:00:08.911Z"
+  "lastUpdate": "2026-12-08T09:41:34.495Z"
 }
