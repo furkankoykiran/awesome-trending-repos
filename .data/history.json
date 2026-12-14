@@ -1,7 +1,392 @@
 {
   "snapshots": [
     {
-      "date": "2026-12-13T11:30:49.061Z",
+      "date": "2026-12-14T12:16:46.358Z",
+      "repos": [
+        {
+          "owner": "twobirdsfly",
+          "name": "Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 14003,
+          "forks": 1815,
+          "starsToday": 3388,
+          "growth": 3388,
+          "rank": 2,
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "fetchedAt": "2026-12-14T12:16:48.079Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "heygen-com",
+          "name": "hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 102664,
+          "forks": 9741,
+          "starsToday": 2731,
+          "growth": 2731,
+          "rank": 1,
+          "url": "https://github.com/heygen-com/hyperframes",
+          "fetchedAt": "2026-12-14T12:16:48.079Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Ray-lea",
+          "name": "Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "stars": 19208,
+          "forks": 636,
+          "starsToday": 1780,
+          "growth": 1780,
+          "rank": 4,
+          "url": "https://github.com/Ray-lea/Argus",
+          "fetchedAt": "2026-12-14T12:16:47.607Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "DietrichGebert",
+          "name": "ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars": 212832,
+          "forks": 12863,
+          "starsToday": 1692,
+          "growth": 1692,
+          "rank": 3,
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "fetchedAt": "2026-12-14T12:16:47.706Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mksglu",
+          "name": "context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 39875,
+          "forks": 2826,
+          "starsToday": 1524,
+          "growth": 1524,
+          "rank": 1,
+          "url": "https://github.com/mksglu/context-mode",
+          "fetchedAt": "2026-12-14T12:16:47.705Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "BaaRai",
+          "name": "ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "language": "Go",
+          "stars": 40980,
+          "forks": 14953,
+          "starsToday": 1170,
+          "growth": 1170,
+          "rank": 4,
+          "url": "https://github.com/BaaRai/ARTEX",
+          "fetchedAt": "2026-12-14T12:16:48.151Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "tt-a1i",
+          "name": "archify",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "language": "JavaScript",
+          "stars": 109999,
+          "forks": 7601,
+          "starsToday": 863,
+          "growth": 863,
+          "rank": 12,
+          "url": "https://github.com/tt-a1i/archify",
+          "fetchedAt": "2026-12-14T12:16:47.708Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "koala73",
+          "name": "worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 94630,
+          "forks": 15015,
+          "starsToday": 852,
+          "growth": 852,
+          "rank": 5,
+          "url": "https://github.com/koala73/worldmonitor",
+          "fetchedAt": "2026-12-14T12:16:48.079Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "cloudflare",
+          "name": "security-audit-skill",
+          "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "language": "JavaScript",
+          "stars": 87449,
+          "forks": 6442,
+          "starsToday": 849,
+          "growth": 849,
+          "rank": 4,
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "fetchedAt": "2026-12-14T12:16:47.706Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mattpocock",
+          "name": "skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 346794,
+          "forks": 29459,
+          "starsToday": 820,
+          "growth": 820,
+          "rank": 4,
+          "url": "https://github.com/mattpocock/skills",
+          "fetchedAt": "2026-12-14T12:16:47.880Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "abhinavxd",
+          "name": "libredesk",
+          "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+          "language": "Go",
+          "stars": 4607,
+          "forks": 614,
+          "starsToday": 773,
+          "growth": 773,
+          "rank": 1,
+          "url": "https://github.com/abhinavxd/libredesk",
+          "fetchedAt": "2026-12-14T12:16:48.150Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "msitarzewski",
+          "name": "agency-agents",
+          "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+          "language": "Shell",
+          "stars": 175353,
+          "forks": 28673,
+          "starsToday": 693,
+          "growth": 693,
+          "rank": 1,
+          "url": "https://github.com/msitarzewski/agency-agents",
+          "fetchedAt": "2026-12-14T12:16:47.879Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "NousResearch",
+          "name": "hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 272003,
+          "forks": 62537,
+          "starsToday": 676,
+          "growth": 676,
+          "rank": 3,
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "fetchedAt": "2026-12-14T12:16:48.104Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "KeygraphHQ",
+          "name": "shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 53776,
+          "forks": 6544,
+          "starsToday": 672,
+          "growth": 672,
+          "rank": 3,
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "fetchedAt": "2026-12-14T12:16:48.079Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "antoniaci",
+          "name": "blackbird",
+          "description": "An OSINT tool to search for accounts by username and email in social networks.",
+          "language": "Python",
+          "stars": 11154,
+          "forks": 1726,
+          "starsToday": 604,
+          "growth": 604,
+          "rank": 10,
+          "url": "https://github.com/antoniaci/blackbird",
+          "fetchedAt": "2026-12-14T12:16:48.105Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "zed-industries",
+          "name": "gpui",
+          "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "stars": 6569,
+          "forks": 563,
+          "starsToday": 577,
+          "growth": 577,
+          "rank": 7,
+          "url": "https://github.com/zed-industries/gpui",
+          "fetchedAt": "2026-12-14T12:16:47.608Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "AlexsJones",
+          "name": "llmfit",
+          "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "language": "Rust",
+          "stars": 40537,
+          "forks": 2847,
+          "starsToday": 553,
+          "growth": 553,
+          "rank": 2,
+          "url": "https://github.com/AlexsJones/llmfit",
+          "fetchedAt": "2026-12-14T12:16:47.606Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Alishahryar1",
+          "name": "free-claude-code",
+          "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "language": "Python",
+          "stars": 79623,
+          "forks": 12364,
+          "starsToday": 500,
+          "growth": 500,
+          "rank": 2,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "fetchedAt": "2026-12-14T12:16:48.104Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "spin311",
+          "name": "epic-free-games-claim",
+          "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+          "language": "TypeScript",
+          "stars": 1683,
+          "forks": 84,
+          "starsToday": 374,
+          "growth": 374,
+          "rank": 11,
+          "url": "https://github.com/spin311/epic-free-games-claim",
+          "fetchedAt": "2026-12-14T12:16:48.080Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "tashfeenahmed",
+          "name": "freellmapi",
+          "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+          "language": "TypeScript",
+          "stars": 65400,
+          "forks": 9798,
+          "starsToday": 366,
+          "growth": 366,
+          "rank": 16,
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "fetchedAt": "2026-12-14T12:16:48.081Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "paperclipai",
+          "name": "paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "language": "TypeScript",
+          "stars": 121766,
+          "forks": 20345,
+          "starsToday": 352,
+          "growth": 352,
+          "rank": 4,
+          "url": "https://github.com/paperclipai/paperclip",
+          "fetchedAt": "2026-12-14T12:16:48.079Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "shiyu-coder",
+          "name": "Kronos",
+          "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "language": "Python",
+          "stars": 49235,
+          "forks": 8256,
+          "starsToday": 352,
+          "growth": 352,
+          "rank": 4,
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "fetchedAt": "2026-12-14T12:16:48.104Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "GeorgeXie2333",
+          "name": "usque-app",
+          "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+          "language": "Rust",
+          "stars": 1514,
+          "forks": 237,
+          "starsToday": 326,
+          "growth": 326,
+          "rank": 5,
+          "url": "https://github.com/GeorgeXie2333/usque-app",
+          "fetchedAt": "2026-12-14T12:16:47.607Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "arjun988",
+          "name": "blender-skills",
+          "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+          "language": "TypeScript",
+          "stars": 7654,
+          "forks": 658,
+          "starsToday": 317,
+          "growth": 317,
+          "rank": 8,
+          "url": "https://github.com/arjun988/blender-skills",
+          "fetchedAt": "2026-12-14T12:16:48.079Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "MervinPraison",
+          "name": "PraisonAI",
+          "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "language": "Python",
+          "stars": 10462,
+          "forks": 1967,
+          "starsToday": 312,
+          "growth": 312,
+          "rank": 9,
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "fetchedAt": "2026-12-14T12:16:48.105Z",
+          "source": "github-trending"
+        }
+      ],
+      "insights": {
+        "risingStar": {
+          "owner": "twobirdsfly",
+          "name": "Hentai-Park",
+          "growth": 3388
+        },
+        "topLanguages": [
+          {
+            "language": "TypeScript",
+            "count": 8
+          },
+          {
+            "language": "Python",
+            "count": 5
+          },
+          {
+            "language": "Rust",
+            "count": 4
+          },
+          {
+            "language": "JavaScript",
+            "count": 4
+          },
+          {
+            "language": "Go",
+            "count": 2
+          }
+        ],
+        "totalStars": 1969770
+      }
+    },
+    {
+      "date": "2026-12-13T11:30:50.469Z",
       "repos": [
         {
           "owner": "heygen-com",
@@ -104721,5 +105106,5 @@
       }
     }
   ],
-  "lastUpdate": "2026-12-13T11:30:49.061Z"
+  "lastUpdate": "2026-12-14T12:16:46.358Z"
 }

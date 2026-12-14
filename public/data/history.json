@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T11:30:50.641Z",
+  "generatedAt": "2026-12-14T12:16:48.429Z",
   "firstDate": "2026-03-17",
-  "lastDate": "2026-12-13",
-  "days": 272,
-  "uniqueRepos": 1016,
-  "latestTotalStars": 2130657,
+  "lastDate": "2026-12-14",
+  "days": 273,
+  "uniqueRepos": 1019,
+  "latestTotalStars": 1969770,
   "series": [
     {
       "date": "2026-03-17",
@@ -1909,6 +1909,13 @@
       "totalStars": 2130657,
       "totalGrowth": 17808,
       "topLanguage": "TypeScript"
+    },
+    {
+      "date": "2026-12-14",
+      "repos": 25,
+      "totalStars": 1969770,
+      "totalGrowth": 23116,
+      "topLanguage": "TypeScript"
     }
   ],
   "topRepos": [
@@ -2847,12 +2854,12 @@
       "owner": "mattpocock",
       "name": "skills",
       "language": "Shell",
-      "appearances": 190,
+      "appearances": 191,
       "firstDate": "2026-04-05",
-      "lastDate": "2026-12-12",
+      "lastDate": "2026-12-14",
       "starsFirst": 11950,
-      "starsLast": 345380,
-      "starGrowth": 333430,
+      "starsLast": 346794,
+      "starGrowth": 334844,
       "points": [
         {
           "date": "2026-04-05",
@@ -3613,6 +3620,10 @@
         {
           "date": "2026-12-12",
           "stars": 345380
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 346794
         }
       ]
     },
@@ -4071,12 +4082,12 @@
       "owner": "msitarzewski",
       "name": "agency-agents",
       "language": "Shell",
-      "appearances": 90,
+      "appearances": 91,
       "firstDate": "2026-04-01",
-      "lastDate": "2026-12-13",
+      "lastDate": "2026-12-14",
       "starsFirst": 67448,
-      "starsLast": 174659,
-      "starGrowth": 107211,
+      "starsLast": 175353,
+      "starGrowth": 107905,
       "points": [
         {
           "date": "2026-04-01",
@@ -4437,6 +4448,10 @@
         {
           "date": "2026-12-13",
           "stars": 174659
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 175353
         }
       ]
     },
@@ -7527,6 +7542,15 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 174659,
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
+    },
+    {
+      "date": "2026-12-14",
+      "obra/superpowers": null,
+      "mattpocock/skills": 346794,
+      "affaan-m/ECC": null,
+      "msitarzewski/agency-agents": 175353,
       "pbakaus/impeccable": null,
       "addyosmani/agent-skills": null
     }
