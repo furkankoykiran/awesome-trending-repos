@@ -1,7 +1,392 @@
 {
   "snapshots": [
     {
-      "date": "2026-12-15T18:08:39.843Z",
+      "date": "2026-12-16T10:55:32.319Z",
+      "repos": [
+        {
+          "owner": "heygen-com",
+          "name": "hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 107726,
+          "forks": 10151,
+          "starsToday": 3193,
+          "growth": 3193,
+          "rank": 1,
+          "url": "https://github.com/heygen-com/hyperframes",
+          "fetchedAt": "2026-12-16T10:55:34.144Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "twobirdsfly",
+          "name": "Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "stars": 18210,
+          "forks": 2140,
+          "starsToday": 2654,
+          "growth": 2654,
+          "rank": 2,
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "fetchedAt": "2026-12-16T10:55:34.144Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "BitterSecurity",
+          "name": "Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 17103,
+          "forks": 3031,
+          "starsToday": 1685,
+          "growth": 1685,
+          "rank": 1,
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "fetchedAt": "2026-12-16T10:55:33.637Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "BaaRai",
+          "name": "ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "language": "Go",
+          "stars": 43420,
+          "forks": 15626,
+          "starsToday": 1303,
+          "growth": 1303,
+          "rank": 4,
+          "url": "https://github.com/BaaRai/ARTEX",
+          "fetchedAt": "2026-12-16T10:55:33.849Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "horizon-rust",
+          "name": "horizon",
+          "description": "Minecraft 26.3 rewritten in Rust.",
+          "language": "Rust",
+          "stars": 14434,
+          "forks": 2581,
+          "starsToday": 1216,
+          "growth": 1216,
+          "rank": 1,
+          "url": "https://github.com/horizon-rust/horizon",
+          "fetchedAt": "2026-12-16T10:55:33.538Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mksglu",
+          "name": "context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 41540,
+          "forks": 2762,
+          "starsToday": 968,
+          "growth": 968,
+          "rank": 1,
+          "url": "https://github.com/mksglu/context-mode",
+          "fetchedAt": "2026-12-16T10:55:33.486Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mattpocock",
+          "name": "skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 348916,
+          "forks": 29639,
+          "starsToday": 953,
+          "growth": 953,
+          "rank": 2,
+          "url": "https://github.com/mattpocock/skills",
+          "fetchedAt": "2026-12-16T10:55:34.026Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "DietrichGebert",
+          "name": "ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars": 214316,
+          "forks": 12729,
+          "starsToday": 769,
+          "growth": 769,
+          "rank": 4,
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "fetchedAt": "2026-12-16T10:55:33.487Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "debpalash",
+          "name": "VoiceStudio",
+          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+          "language": "Python",
+          "stars": 128700,
+          "forks": 14472,
+          "starsToday": 726,
+          "growth": 726,
+          "rank": 7,
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "fetchedAt": "2026-12-16T10:55:33.638Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "NousResearch",
+          "name": "hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 273343,
+          "forks": 62647,
+          "starsToday": 672,
+          "growth": 672,
+          "rank": 2,
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "fetchedAt": "2026-12-16T10:55:33.637Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Alishahryar1",
+          "name": "free-claude-code",
+          "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "language": "Python",
+          "stars": 80558,
+          "forks": 12510,
+          "starsToday": 651,
+          "growth": 651,
+          "rank": 8,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "fetchedAt": "2026-12-16T10:55:33.638Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "danieldaeschle",
+          "name": "rusty-teams",
+          "description": "A fast, native Microsoft Teams chat client.",
+          "language": "Rust",
+          "stars": 2204,
+          "forks": 256,
+          "starsToday": 621,
+          "growth": 621,
+          "rank": 2,
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "fetchedAt": "2026-12-16T10:55:33.538Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "cursor",
+          "name": "plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "stars": 25479,
+          "forks": 2953,
+          "starsToday": 594,
+          "growth": 594,
+          "rank": 5,
+          "url": "https://github.com/cursor/plugins",
+          "fetchedAt": "2026-12-16T10:55:34.144Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "obra",
+          "name": "superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 338896,
+          "forks": 30236,
+          "starsToday": 588,
+          "growth": 588,
+          "rank": 1,
+          "url": "https://github.com/obra/superpowers",
+          "fetchedAt": "2026-12-16T10:55:34.026Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "abhinavxd",
+          "name": "libredesk",
+          "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+          "language": "Go",
+          "stars": 5338,
+          "forks": 720,
+          "starsToday": 563,
+          "growth": 563,
+          "rank": 1,
+          "url": "https://github.com/abhinavxd/libredesk",
+          "fetchedAt": "2026-12-16T10:55:33.849Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "KeygraphHQ",
+          "name": "shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "language": "TypeScript",
+          "stars": 54537,
+          "forks": 6670,
+          "starsToday": 489,
+          "growth": 489,
+          "rank": 4,
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "fetchedAt": "2026-12-16T10:55:34.144Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "AlexsJones",
+          "name": "llmfit",
+          "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "language": "Rust",
+          "stars": 41228,
+          "forks": 2965,
+          "starsToday": 486,
+          "growth": 486,
+          "rank": 3,
+          "url": "https://github.com/AlexsJones/llmfit",
+          "fetchedAt": "2026-12-16T10:55:33.538Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "longbridge",
+          "name": "gpui-kit",
+          "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+          "language": "Rust",
+          "stars": 23038,
+          "forks": 1444,
+          "starsToday": 467,
+          "growth": 467,
+          "rank": 5,
+          "url": "https://github.com/longbridge/gpui-kit",
+          "fetchedAt": "2026-12-16T10:55:33.538Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "openai",
+          "name": "skills",
+          "description": "Skills Catalog for Codex",
+          "language": "Python",
+          "stars": 30324,
+          "forks": 2257,
+          "starsToday": 460,
+          "growth": 460,
+          "rank": 12,
+          "url": "https://github.com/openai/skills",
+          "fetchedAt": "2026-12-16T10:55:33.638Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "msitarzewski",
+          "name": "agency-agents",
+          "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+          "language": "Shell",
+          "stars": 176290,
+          "forks": 28826,
+          "starsToday": 386,
+          "growth": 386,
+          "rank": 4,
+          "url": "https://github.com/msitarzewski/agency-agents",
+          "fetchedAt": "2026-12-16T10:55:34.026Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "microsoft",
+          "name": "markitdown",
+          "description": "Python tool for converting files and office documents to Markdown.",
+          "language": "Python",
+          "stars": 202221,
+          "forks": 15503,
+          "starsToday": 274,
+          "growth": 274,
+          "rank": 4,
+          "url": "https://github.com/microsoft/markitdown",
+          "fetchedAt": "2026-12-16T10:55:33.637Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "paperclipai",
+          "name": "paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "language": "TypeScript",
+          "stars": 122293,
+          "forks": 20440,
+          "starsToday": 265,
+          "growth": 265,
+          "rank": 3,
+          "url": "https://github.com/paperclipai/paperclip",
+          "fetchedAt": "2026-12-16T10:55:34.144Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "google-research",
+          "name": "harness2",
+          "description": "",
+          "language": "Python",
+          "stars": 29073,
+          "forks": 2919,
+          "starsToday": 246,
+          "growth": 246,
+          "rank": 6,
+          "url": "https://github.com/google-research/harness2",
+          "fetchedAt": "2026-12-16T10:55:33.638Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "cathrynlavery",
+          "name": "diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "stars": 82416,
+          "forks": 5689,
+          "starsToday": 212,
+          "growth": 212,
+          "rank": 6,
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "fetchedAt": "2026-12-16T10:55:33.773Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "openai",
+          "name": "codex",
+          "description": "Coding agent that runs in your terminal",
+          "language": "Rust",
+          "stars": 138755,
+          "forks": 21962,
+          "starsToday": 193,
+          "growth": 193,
+          "rank": 7,
+          "url": "https://github.com/openai/codex",
+          "fetchedAt": "2026-12-16T10:55:33.539Z",
+          "source": "github-trending"
+        }
+      ],
+      "insights": {
+        "risingStar": {
+          "owner": "heygen-com",
+          "name": "hyperframes",
+          "growth": 3193
+        },
+        "topLanguages": [
+          {
+            "language": "Python",
+            "count": 7
+          },
+          {
+            "language": "TypeScript",
+            "count": 5
+          },
+          {
+            "language": "Rust",
+            "count": 5
+          },
+          {
+            "language": "Shell",
+            "count": 3
+          },
+          {
+            "language": "Go",
+            "count": 2
+          }
+        ],
+        "totalStars": 2560358
+      }
+    },
+    {
+      "date": "2026-12-15T18:08:41.522Z",
       "repos": [
         {
           "owner": "heygen-com",
@@ -105491,5 +105876,5 @@
       }
     }
   ],
-  "lastUpdate": "2026-12-15T18:08:39.843Z"
+  "lastUpdate": "2026-12-16T10:55:32.319Z"
 }
