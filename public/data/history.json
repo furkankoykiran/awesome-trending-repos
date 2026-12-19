@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T03:49:47.471Z",
+  "generatedAt": "2026-12-19T03:45:02.361Z",
   "firstDate": "2026-03-17",
-  "lastDate": "2026-12-18",
-  "days": 277,
-  "uniqueRepos": 1030,
-  "latestTotalStars": 2240865,
+  "lastDate": "2026-12-19",
+  "days": 278,
+  "uniqueRepos": 1034,
+  "latestTotalStars": 2455152,
   "series": [
     {
       "date": "2026-03-17",
@@ -1944,6 +1944,13 @@
       "totalStars": 2240865,
       "totalGrowth": 14811,
       "topLanguage": "TypeScript"
+    },
+    {
+      "date": "2026-12-19",
+      "repos": 25,
+      "totalStars": 2455152,
+      "totalGrowth": 15469,
+      "topLanguage": "TypeScript"
     }
   ],
   "topRepos": [
@@ -1952,12 +1959,12 @@
       "owner": "obra",
       "name": "superpowers",
       "language": "Shell",
-      "appearances": 233,
+      "appearances": 234,
       "firstDate": "2026-03-17",
-      "lastDate": "2026-12-18",
+      "lastDate": "2026-12-19",
       "starsFirst": 90406,
-      "starsLast": 339884,
-      "starGrowth": 249478,
+      "starsLast": 340498,
+      "starGrowth": 250092,
       "points": [
         {
           "date": "2026-03-17",
@@ -2890,6 +2897,10 @@
         {
           "date": "2026-12-18",
           "stars": 339884
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 340498
         }
       ]
     },
@@ -2898,12 +2909,12 @@
       "owner": "mattpocock",
       "name": "skills",
       "language": "Shell",
-      "appearances": 195,
+      "appearances": 196,
       "firstDate": "2026-04-05",
-      "lastDate": "2026-12-18",
+      "lastDate": "2026-12-19",
       "starsFirst": 11950,
-      "starsLast": 351040,
-      "starGrowth": 339090,
+      "starsLast": 352156,
+      "starGrowth": 340206,
       "points": [
         {
           "date": "2026-04-05",
@@ -3684,6 +3695,10 @@
         {
           "date": "2026-12-18",
           "stars": 351040
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 352156
         }
       ]
     },
@@ -4532,6 +4547,332 @@
       ]
     },
     {
+      "key": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "language": "Rust",
+      "appearances": 78,
+      "firstDate": "2026-03-23",
+      "lastDate": "2026-12-19",
+      "starsFirst": 12334,
+      "starsLast": 128184,
+      "starGrowth": 115850,
+      "points": [
+        {
+          "date": "2026-03-23",
+          "stars": 12334
+        },
+        {
+          "date": "2026-03-25",
+          "stars": 13269
+        },
+        {
+          "date": "2026-03-26",
+          "stars": 13560
+        },
+        {
+          "date": "2026-04-08",
+          "stars": 16839
+        },
+        {
+          "date": "2026-04-09",
+          "stars": 17353
+        },
+        {
+          "date": "2026-04-10",
+          "stars": 17809
+        },
+        {
+          "date": "2026-04-11",
+          "stars": 18219
+        },
+        {
+          "date": "2026-04-12",
+          "stars": 18489
+        },
+        {
+          "date": "2026-04-17",
+          "stars": 19986
+        },
+        {
+          "date": "2026-04-18",
+          "stars": 20317
+        },
+        {
+          "date": "2026-04-19",
+          "stars": 20494
+        },
+        {
+          "date": "2026-04-30",
+          "stars": 23415
+        },
+        {
+          "date": "2026-05-01",
+          "stars": 23802
+        },
+        {
+          "date": "2026-05-02",
+          "stars": 24087
+        },
+        {
+          "date": "2026-05-10",
+          "stars": 26561
+        },
+        {
+          "date": "2026-05-26",
+          "stars": 30228
+        },
+        {
+          "date": "2026-05-29",
+          "stars": 31053
+        },
+        {
+          "date": "2026-05-30",
+          "stars": 31360
+        },
+        {
+          "date": "2026-05-31",
+          "stars": 31636
+        },
+        {
+          "date": "2026-06-01",
+          "stars": 31967
+        },
+        {
+          "date": "2026-06-02",
+          "stars": 32690
+        },
+        {
+          "date": "2026-06-03",
+          "stars": 33497
+        },
+        {
+          "date": "2026-06-04",
+          "stars": 34079
+        },
+        {
+          "date": "2026-06-05",
+          "stars": 34436
+        },
+        {
+          "date": "2026-06-10",
+          "stars": 36797
+        },
+        {
+          "date": "2026-06-25",
+          "stars": 41140
+        },
+        {
+          "date": "2026-06-26",
+          "stars": 41423
+        },
+        {
+          "date": "2026-07-04",
+          "stars": 43313
+        },
+        {
+          "date": "2026-07-05",
+          "stars": 43517
+        },
+        {
+          "date": "2026-07-09",
+          "stars": 44756
+        },
+        {
+          "date": "2026-07-10",
+          "stars": 45103
+        },
+        {
+          "date": "2026-07-11",
+          "stars": 45431
+        },
+        {
+          "date": "2026-07-12",
+          "stars": 45715
+        },
+        {
+          "date": "2026-07-13",
+          "stars": 46014
+        },
+        {
+          "date": "2026-07-26",
+          "stars": 50145
+        },
+        {
+          "date": "2026-07-27",
+          "stars": 50740
+        },
+        {
+          "date": "2026-07-28",
+          "stars": 51599
+        },
+        {
+          "date": "2026-07-29",
+          "stars": 52267
+        },
+        {
+          "date": "2026-07-30",
+          "stars": 52638
+        },
+        {
+          "date": "2026-08-06",
+          "stars": 55851
+        },
+        {
+          "date": "2026-08-08",
+          "stars": 56731
+        },
+        {
+          "date": "2026-08-21",
+          "stars": 61084
+        },
+        {
+          "date": "2026-08-22",
+          "stars": 61390
+        },
+        {
+          "date": "2026-08-25",
+          "stars": 62247
+        },
+        {
+          "date": "2026-08-29",
+          "stars": 63643
+        },
+        {
+          "date": "2026-09-03",
+          "stars": 65033
+        },
+        {
+          "date": "2026-09-04",
+          "stars": 65373
+        },
+        {
+          "date": "2026-09-05",
+          "stars": 65630
+        },
+        {
+          "date": "2026-09-06",
+          "stars": 65847
+        },
+        {
+          "date": "2026-09-24",
+          "stars": 70391
+        },
+        {
+          "date": "2026-09-25",
+          "stars": 70824
+        },
+        {
+          "date": "2026-09-26",
+          "stars": 71236
+        },
+        {
+          "date": "2026-09-27",
+          "stars": 71601
+        },
+        {
+          "date": "2026-09-30",
+          "stars": 72639
+        },
+        {
+          "date": "2026-10-01",
+          "stars": 73100
+        },
+        {
+          "date": "2026-10-02",
+          "stars": 73762
+        },
+        {
+          "date": "2026-10-03",
+          "stars": 74401
+        },
+        {
+          "date": "2026-10-04",
+          "stars": 75427
+        },
+        {
+          "date": "2026-10-05",
+          "stars": 76410
+        },
+        {
+          "date": "2026-10-06",
+          "stars": 77156
+        },
+        {
+          "date": "2026-10-07",
+          "stars": 77790
+        },
+        {
+          "date": "2026-10-20",
+          "stars": 83288
+        },
+        {
+          "date": "2026-10-21",
+          "stars": 83913
+        },
+        {
+          "date": "2026-10-22",
+          "stars": 84499
+        },
+        {
+          "date": "2026-10-23",
+          "stars": 85044
+        },
+        {
+          "date": "2026-10-24",
+          "stars": 85591
+        },
+        {
+          "date": "2026-10-25",
+          "stars": 86499
+        },
+        {
+          "date": "2026-10-26",
+          "stars": 87853
+        },
+        {
+          "date": "2026-10-27",
+          "stars": 89358
+        },
+        {
+          "date": "2026-10-28",
+          "stars": 90799
+        },
+        {
+          "date": "2026-10-29",
+          "stars": 93134
+        },
+        {
+          "date": "2026-10-30",
+          "stars": 95682
+        },
+        {
+          "date": "2026-10-31",
+          "stars": 97217
+        },
+        {
+          "date": "2026-11-01",
+          "stars": 98427
+        },
+        {
+          "date": "2026-11-02",
+          "stars": 99555
+        },
+        {
+          "date": "2026-11-06",
+          "stars": 104101
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 112361
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 128184
+        }
+      ]
+    },
+    {
       "key": "addyosmani/agent-skills",
       "owner": "addyosmani",
       "name": "agent-skills",
@@ -4856,328 +5197,6 @@
           "stars": 125510
         }
       ]
-    },
-    {
-      "key": "pbakaus/impeccable",
-      "owner": "pbakaus",
-      "name": "impeccable",
-      "language": "Rust",
-      "appearances": 77,
-      "firstDate": "2026-03-23",
-      "lastDate": "2026-11-18",
-      "starsFirst": 12334,
-      "starsLast": 112361,
-      "starGrowth": 100027,
-      "points": [
-        {
-          "date": "2026-03-23",
-          "stars": 12334
-        },
-        {
-          "date": "2026-03-25",
-          "stars": 13269
-        },
-        {
-          "date": "2026-03-26",
-          "stars": 13560
-        },
-        {
-          "date": "2026-04-08",
-          "stars": 16839
-        },
-        {
-          "date": "2026-04-09",
-          "stars": 17353
-        },
-        {
-          "date": "2026-04-10",
-          "stars": 17809
-        },
-        {
-          "date": "2026-04-11",
-          "stars": 18219
-        },
-        {
-          "date": "2026-04-12",
-          "stars": 18489
-        },
-        {
-          "date": "2026-04-17",
-          "stars": 19986
-        },
-        {
-          "date": "2026-04-18",
-          "stars": 20317
-        },
-        {
-          "date": "2026-04-19",
-          "stars": 20494
-        },
-        {
-          "date": "2026-04-30",
-          "stars": 23415
-        },
-        {
-          "date": "2026-05-01",
-          "stars": 23802
-        },
-        {
-          "date": "2026-05-02",
-          "stars": 24087
-        },
-        {
-          "date": "2026-05-10",
-          "stars": 26561
-        },
-        {
-          "date": "2026-05-26",
-          "stars": 30228
-        },
-        {
-          "date": "2026-05-29",
-          "stars": 31053
-        },
-        {
-          "date": "2026-05-30",
-          "stars": 31360
-        },
-        {
-          "date": "2026-05-31",
-          "stars": 31636
-        },
-        {
-          "date": "2026-06-01",
-          "stars": 31967
-        },
-        {
-          "date": "2026-06-02",
-          "stars": 32690
-        },
-        {
-          "date": "2026-06-03",
-          "stars": 33497
-        },
-        {
-          "date": "2026-06-04",
-          "stars": 34079
-        },
-        {
-          "date": "2026-06-05",
-          "stars": 34436
-        },
-        {
-          "date": "2026-06-10",
-          "stars": 36797
-        },
-        {
-          "date": "2026-06-25",
-          "stars": 41140
-        },
-        {
-          "date": "2026-06-26",
-          "stars": 41423
-        },
-        {
-          "date": "2026-07-04",
-          "stars": 43313
-        },
-        {
-          "date": "2026-07-05",
-          "stars": 43517
-        },
-        {
-          "date": "2026-07-09",
-          "stars": 44756
-        },
-        {
-          "date": "2026-07-10",
-          "stars": 45103
-        },
-        {
-          "date": "2026-07-11",
-          "stars": 45431
-        },
-        {
-          "date": "2026-07-12",
-          "stars": 45715
-        },
-        {
-          "date": "2026-07-13",
-          "stars": 46014
-        },
-        {
-          "date": "2026-07-26",
-          "stars": 50145
-        },
-        {
-          "date": "2026-07-27",
-          "stars": 50740
-        },
-        {
-          "date": "2026-07-28",
-          "stars": 51599
-        },
-        {
-          "date": "2026-07-29",
-          "stars": 52267
-        },
-        {
-          "date": "2026-07-30",
-          "stars": 52638
-        },
-        {
-          "date": "2026-08-06",
-          "stars": 55851
-        },
-        {
-          "date": "2026-08-08",
-          "stars": 56731
-        },
-        {
-          "date": "2026-08-21",
-          "stars": 61084
-        },
-        {
-          "date": "2026-08-22",
-          "stars": 61390
-        },
-        {
-          "date": "2026-08-25",
-          "stars": 62247
-        },
-        {
-          "date": "2026-08-29",
-          "stars": 63643
-        },
-        {
-          "date": "2026-09-03",
-          "stars": 65033
-        },
-        {
-          "date": "2026-09-04",
-          "stars": 65373
-        },
-        {
-          "date": "2026-09-05",
-          "stars": 65630
-        },
-        {
-          "date": "2026-09-06",
-          "stars": 65847
-        },
-        {
-          "date": "2026-09-24",
-          "stars": 70391
-        },
-        {
-          "date": "2026-09-25",
-          "stars": 70824
-        },
-        {
-          "date": "2026-09-26",
-          "stars": 71236
-        },
-        {
-          "date": "2026-09-27",
-          "stars": 71601
-        },
-        {
-          "date": "2026-09-30",
-          "stars": 72639
-        },
-        {
-          "date": "2026-10-01",
-          "stars": 73100
-        },
-        {
-          "date": "2026-10-02",
-          "stars": 73762
-        },
-        {
-          "date": "2026-10-03",
-          "stars": 74401
-        },
-        {
-          "date": "2026-10-04",
-          "stars": 75427
-        },
-        {
-          "date": "2026-10-05",
-          "stars": 76410
-        },
-        {
-          "date": "2026-10-06",
-          "stars": 77156
-        },
-        {
-          "date": "2026-10-07",
-          "stars": 77790
-        },
-        {
-          "date": "2026-10-20",
-          "stars": 83288
-        },
-        {
-          "date": "2026-10-21",
-          "stars": 83913
-        },
-        {
-          "date": "2026-10-22",
-          "stars": 84499
-        },
-        {
-          "date": "2026-10-23",
-          "stars": 85044
-        },
-        {
-          "date": "2026-10-24",
-          "stars": 85591
-        },
-        {
-          "date": "2026-10-25",
-          "stars": 86499
-        },
-        {
-          "date": "2026-10-26",
-          "stars": 87853
-        },
-        {
-          "date": "2026-10-27",
-          "stars": 89358
-        },
-        {
-          "date": "2026-10-28",
-          "stars": 90799
-        },
-        {
-          "date": "2026-10-29",
-          "stars": 93134
-        },
-        {
-          "date": "2026-10-30",
-          "stars": 95682
-        },
-        {
-          "date": "2026-10-31",
-          "stars": 97217
-        },
-        {
-          "date": "2026-11-01",
-          "stars": 98427
-        },
-        {
-          "date": "2026-11-02",
-          "stars": 99555
-        },
-        {
-          "date": "2026-11-06",
-          "stars": 104101
-        },
-        {
-          "date": "2026-11-18",
-          "stars": 112361
-        }
-      ]
     }
   ],
   "timeline": [
@@ -5187,8 +5206,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-18",
@@ -5196,8 +5215,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-19",
@@ -5205,8 +5224,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-20",
@@ -5214,8 +5233,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-21",
@@ -5223,8 +5242,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-22",
@@ -5232,8 +5251,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-23",
@@ -5241,8 +5260,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 12334
+      "pbakaus/impeccable": 12334,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-24",
@@ -5250,8 +5269,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-25",
@@ -5259,8 +5278,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 13269
+      "pbakaus/impeccable": 13269,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-26",
@@ -5268,8 +5287,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 13560
+      "pbakaus/impeccable": 13560,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-27",
@@ -5277,8 +5296,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-28",
@@ -5286,8 +5305,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-29",
@@ -5295,8 +5314,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-30",
@@ -5304,8 +5323,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-03-31",
@@ -5313,8 +5332,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-01",
@@ -5322,8 +5341,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 67448,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-02",
@@ -5331,8 +5350,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 68199,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-03",
@@ -5340,8 +5359,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-04",
@@ -5349,8 +5368,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-05",
@@ -5358,8 +5377,8 @@
       "mattpocock/skills": 11950,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 71095,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-06",
@@ -5367,8 +5386,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 72015,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-07",
@@ -5376,8 +5395,8 @@
       "mattpocock/skills": 12539,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 73063,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-08",
@@ -5385,8 +5404,8 @@
       "mattpocock/skills": 12927,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 74411,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 16839
+      "pbakaus/impeccable": 16839,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-09",
@@ -5394,8 +5413,8 @@
       "mattpocock/skills": 13179,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 75811,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 17353
+      "pbakaus/impeccable": 17353,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-10",
@@ -5403,8 +5422,8 @@
       "mattpocock/skills": 13507,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 76869,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 17809
+      "pbakaus/impeccable": 17809,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-11",
@@ -5412,8 +5431,8 @@
       "mattpocock/skills": 13842,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 18219
+      "pbakaus/impeccable": 18219,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-12",
@@ -5421,8 +5440,8 @@
       "mattpocock/skills": 14098,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 18489
+      "pbakaus/impeccable": 18489,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-13",
@@ -5430,8 +5449,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-14",
@@ -5439,8 +5458,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-15",
@@ -5448,8 +5467,8 @@
       "mattpocock/skills": 15028,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-16",
@@ -5457,8 +5476,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-17",
@@ -5466,8 +5485,8 @@
       "mattpocock/skills": 15715,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 19986
+      "pbakaus/impeccable": 19986,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-18",
@@ -5475,8 +5494,8 @@
       "mattpocock/skills": 16056,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 81667,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 20317
+      "pbakaus/impeccable": 20317,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-19",
@@ -5484,8 +5503,8 @@
       "mattpocock/skills": 16262,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 82612,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 20494
+      "pbakaus/impeccable": 20494,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-20",
@@ -5493,8 +5512,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 83398,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-21",
@@ -5502,8 +5521,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 84097,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-22",
@@ -5511,8 +5530,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-23",
@@ -5520,8 +5539,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 85381,
-      "addyosmani/agent-skills": 21189,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 21189
     },
     {
       "date": "2026-04-24",
@@ -5529,8 +5548,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 21930,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 21930
     },
     {
       "date": "2026-04-25",
@@ -5538,8 +5557,8 @@
       "mattpocock/skills": 18196,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 86451,
-      "addyosmani/agent-skills": 22690,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 22690
     },
     {
       "date": "2026-04-26",
@@ -5547,8 +5566,8 @@
       "mattpocock/skills": 20011,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 23005,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 23005
     },
     {
       "date": "2026-04-27",
@@ -5556,8 +5575,8 @@
       "mattpocock/skills": 23619,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-04-28",
@@ -5565,8 +5584,8 @@
       "mattpocock/skills": 30225,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 24578,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 24578
     },
     {
       "date": "2026-04-29",
@@ -5574,8 +5593,8 @@
       "mattpocock/skills": 37290,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 25293,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 25293
     },
     {
       "date": "2026-04-30",
@@ -5583,8 +5602,8 @@
       "mattpocock/skills": 44535,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 23415
+      "pbakaus/impeccable": 23415,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-01",
@@ -5592,8 +5611,8 @@
       "mattpocock/skills": 49458,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 89612,
-      "addyosmani/agent-skills": 26703,
-      "pbakaus/impeccable": 23802
+      "pbakaus/impeccable": 23802,
+      "addyosmani/agent-skills": 26703
     },
     {
       "date": "2026-05-02",
@@ -5601,8 +5620,8 @@
       "mattpocock/skills": 52539,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 90129,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 24087
+      "pbakaus/impeccable": 24087,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-03",
@@ -5610,8 +5629,8 @@
       "mattpocock/skills": 55048,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 90577,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-04",
@@ -5619,8 +5638,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 91401,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-05",
@@ -5628,8 +5647,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 92630,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-06",
@@ -5637,8 +5656,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 93612,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-07",
@@ -5646,8 +5665,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 94360,
-      "addyosmani/agent-skills": 30460,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 30460
     },
     {
       "date": "2026-05-08",
@@ -5655,8 +5674,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 32952,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 32952
     },
     {
       "date": "2026-05-09",
@@ -5664,8 +5683,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 35359,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 35359
     },
     {
       "date": "2026-05-10",
@@ -5673,8 +5692,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 37377,
-      "pbakaus/impeccable": 26561
+      "pbakaus/impeccable": 26561,
+      "addyosmani/agent-skills": 37377
     },
     {
       "date": "2026-05-11",
@@ -5682,8 +5701,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 38398,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 38398
     },
     {
       "date": "2026-05-12",
@@ -5691,8 +5710,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-13",
@@ -5700,8 +5719,8 @@
       "mattpocock/skills": 76006,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-14",
@@ -5709,8 +5728,8 @@
       "mattpocock/skills": 78966,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-15",
@@ -5718,8 +5737,8 @@
       "mattpocock/skills": 82266,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-16",
@@ -5727,8 +5746,8 @@
       "mattpocock/skills": 84953,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 97929,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-17",
@@ -5736,8 +5755,8 @@
       "mattpocock/skills": 86854,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 98442,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-18",
@@ -5745,8 +5764,8 @@
       "mattpocock/skills": 88952,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 99089,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-19",
@@ -5754,8 +5773,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 100036,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-20",
@@ -5763,8 +5782,8 @@
       "mattpocock/skills": 94460,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 101603,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-21",
@@ -5772,8 +5791,8 @@
       "mattpocock/skills": 96951,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 102834,
-      "addyosmani/agent-skills": 44252,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 44252
     },
     {
       "date": "2026-05-22",
@@ -5781,8 +5800,8 @@
       "mattpocock/skills": 99056,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 103668,
-      "addyosmani/agent-skills": 44591,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 44591
     },
     {
       "date": "2026-05-23",
@@ -5790,8 +5809,8 @@
       "mattpocock/skills": 101037,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 104231,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-24",
@@ -5799,8 +5818,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-25",
@@ -5808,8 +5827,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-26",
@@ -5817,8 +5836,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 192345,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 30228
+      "pbakaus/impeccable": 30228,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-27",
@@ -5826,8 +5845,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 194357,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-28",
@@ -5835,8 +5854,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 196012,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 46475,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 46475
     },
     {
       "date": "2026-05-29",
@@ -5844,8 +5863,8 @@
       "mattpocock/skills": 110177,
       "affaan-m/ECC": 197263,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 31053
+      "pbakaus/impeccable": 31053,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-30",
@@ -5853,8 +5872,8 @@
       "mattpocock/skills": 111503,
       "affaan-m/ECC": 198582,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 31360
+      "pbakaus/impeccable": 31360,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-05-31",
@@ -5862,8 +5881,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 199297,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 31636
+      "pbakaus/impeccable": 31636,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-01",
@@ -5871,8 +5890,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 47415,
-      "pbakaus/impeccable": 31967
+      "pbakaus/impeccable": 31967,
+      "addyosmani/agent-skills": 47415
     },
     {
       "date": "2026-06-02",
@@ -5880,8 +5899,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 202216,
       "msitarzewski/agency-agents": 106701,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 32690
+      "pbakaus/impeccable": 32690,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-03",
@@ -5889,8 +5908,8 @@
       "mattpocock/skills": 115263,
       "affaan-m/ECC": 203953,
       "msitarzewski/agency-agents": 106986,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 33497
+      "pbakaus/impeccable": 33497,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-04",
@@ -5898,8 +5917,8 @@
       "mattpocock/skills": 116439,
       "affaan-m/ECC": 205741,
       "msitarzewski/agency-agents": 107240,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 34079
+      "pbakaus/impeccable": 34079,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-05",
@@ -5907,8 +5926,8 @@
       "mattpocock/skills": 117623,
       "affaan-m/ECC": 207226,
       "msitarzewski/agency-agents": 107471,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 34436
+      "pbakaus/impeccable": 34436,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-06",
@@ -5916,8 +5935,8 @@
       "mattpocock/skills": 118681,
       "affaan-m/ECC": 208359,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 48460,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 48460
     },
     {
       "date": "2026-06-07",
@@ -5925,8 +5944,8 @@
       "mattpocock/skills": 119492,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 107932,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-08",
@@ -5934,8 +5953,8 @@
       "mattpocock/skills": 120405,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 48947,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 48947
     },
     {
       "date": "2026-06-09",
@@ -5943,8 +5962,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 49288,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 49288
     },
     {
       "date": "2026-06-10",
@@ -5952,8 +5971,8 @@
       "mattpocock/skills": 123179,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 108907,
-      "addyosmani/agent-skills": 49822,
-      "pbakaus/impeccable": 36797
+      "pbakaus/impeccable": 36797,
+      "addyosmani/agent-skills": 49822
     },
     {
       "date": "2026-06-11",
@@ -5961,8 +5980,8 @@
       "mattpocock/skills": 124388,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 110428,
-      "addyosmani/agent-skills": 51781,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 51781
     },
     {
       "date": "2026-06-12",
@@ -5970,8 +5989,8 @@
       "mattpocock/skills": 125724,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 111565,
-      "addyosmani/agent-skills": 54720,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 54720
     },
     {
       "date": "2026-06-13",
@@ -5979,8 +5998,8 @@
       "mattpocock/skills": 126947,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 112414,
-      "addyosmani/agent-skills": 56798,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 56798
     },
     {
       "date": "2026-06-14",
@@ -5988,8 +6007,8 @@
       "mattpocock/skills": 127816,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 112883,
-      "addyosmani/agent-skills": 58374,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 58374
     },
     {
       "date": "2026-06-15",
@@ -5997,8 +6016,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 59474,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 59474
     },
     {
       "date": "2026-06-16",
@@ -6006,8 +6025,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-17",
@@ -6015,8 +6034,8 @@
       "mattpocock/skills": 131906,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-18",
@@ -6024,8 +6043,8 @@
       "mattpocock/skills": 133568,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-19",
@@ -6033,8 +6052,8 @@
       "mattpocock/skills": 135412,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-20",
@@ -6042,8 +6061,8 @@
       "mattpocock/skills": 136845,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-21",
@@ -6051,8 +6070,8 @@
       "mattpocock/skills": 138226,
       "affaan-m/ECC": 218857,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-22",
@@ -6060,8 +6079,8 @@
       "mattpocock/skills": 139742,
       "affaan-m/ECC": 219331,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-23",
@@ -6069,8 +6088,8 @@
       "mattpocock/skills": 141624,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-24",
@@ -6078,8 +6097,8 @@
       "mattpocock/skills": 143301,
       "affaan-m/ECC": 220528,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 65960,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 65960
     },
     {
       "date": "2026-06-25",
@@ -6087,8 +6106,8 @@
       "mattpocock/skills": 144856,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 41140
+      "pbakaus/impeccable": 41140,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-26",
@@ -6096,8 +6115,8 @@
       "mattpocock/skills": 146304,
       "affaan-m/ECC": 221753,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 41423
+      "pbakaus/impeccable": 41423,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-27",
@@ -6105,8 +6124,8 @@
       "mattpocock/skills": 147467,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-28",
@@ -6114,8 +6133,8 @@
       "mattpocock/skills": 148352,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-29",
@@ -6123,8 +6142,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 117537,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-06-30",
@@ -6132,8 +6151,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 118870,
-      "addyosmani/agent-skills": 67957,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 67957
     },
     {
       "date": "2026-07-01",
@@ -6141,8 +6160,8 @@
       "mattpocock/skills": 151716,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 120872,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-02",
@@ -6150,8 +6169,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 224658,
       "msitarzewski/agency-agents": 123392,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-03",
@@ -6159,8 +6178,8 @@
       "mattpocock/skills": 154450,
       "affaan-m/ECC": 225231,
       "msitarzewski/agency-agents": 125609,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-04",
@@ -6168,8 +6187,8 @@
       "mattpocock/skills": 155627,
       "affaan-m/ECC": 225711,
       "msitarzewski/agency-agents": 126530,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 43313
+      "pbakaus/impeccable": 43313,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-05",
@@ -6177,8 +6196,8 @@
       "mattpocock/skills": 156638,
       "affaan-m/ECC": 226060,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 43517
+      "pbakaus/impeccable": 43517,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-06",
@@ -6186,8 +6205,8 @@
       "mattpocock/skills": 157607,
       "affaan-m/ECC": 226352,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-07",
@@ -6195,8 +6214,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 70945,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 70945
     },
     {
       "date": "2026-07-08",
@@ -6204,8 +6223,8 @@
       "mattpocock/skills": 159904,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 72237,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 72237
     },
     {
       "date": "2026-07-09",
@@ -6213,8 +6232,8 @@
       "mattpocock/skills": 161466,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 74290,
-      "pbakaus/impeccable": 44756
+      "pbakaus/impeccable": 44756,
+      "addyosmani/agent-skills": 74290
     },
     {
       "date": "2026-07-10",
@@ -6222,8 +6241,8 @@
       "mattpocock/skills": 163152,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 75975,
-      "pbakaus/impeccable": 45103
+      "pbakaus/impeccable": 45103,
+      "addyosmani/agent-skills": 75975
     },
     {
       "date": "2026-07-11",
@@ -6231,8 +6250,8 @@
       "mattpocock/skills": 164712,
       "affaan-m/ECC": 228286,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 76852,
-      "pbakaus/impeccable": 45431
+      "pbakaus/impeccable": 45431,
+      "addyosmani/agent-skills": 76852
     },
     {
       "date": "2026-07-12",
@@ -6240,8 +6259,8 @@
       "mattpocock/skills": 165818,
       "affaan-m/ECC": 228628,
       "msitarzewski/agency-agents": 130495,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 45715
+      "pbakaus/impeccable": 45715,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-13",
@@ -6249,8 +6268,8 @@
       "mattpocock/skills": 166943,
       "affaan-m/ECC": 228971,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 46014
+      "pbakaus/impeccable": 46014,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-14",
@@ -6258,8 +6277,8 @@
       "mattpocock/skills": 168478,
       "affaan-m/ECC": 229283,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-15",
@@ -6267,8 +6286,8 @@
       "mattpocock/skills": 170363,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-16",
@@ -6276,8 +6295,8 @@
       "mattpocock/skills": 172396,
       "affaan-m/ECC": 230144,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-17",
@@ -6285,8 +6304,8 @@
       "mattpocock/skills": 174358,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-18",
@@ -6294,8 +6313,8 @@
       "mattpocock/skills": 175703,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-19",
@@ -6303,8 +6322,8 @@
       "mattpocock/skills": 176644,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-20",
@@ -6312,8 +6331,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 134012,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-21",
@@ -6321,8 +6340,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 231589,
       "msitarzewski/agency-agents": 134774,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-22",
@@ -6330,8 +6349,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 231917,
       "msitarzewski/agency-agents": 135451,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-23",
@@ -6339,8 +6358,8 @@
       "mattpocock/skills": 182567,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 135903,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-24",
@@ -6348,8 +6367,8 @@
       "mattpocock/skills": 184776,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-25",
@@ -6357,8 +6376,8 @@
       "mattpocock/skills": 186853,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-26",
@@ -6366,8 +6385,8 @@
       "mattpocock/skills": 188335,
       "affaan-m/ECC": 233339,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 50145
+      "pbakaus/impeccable": 50145,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-27",
@@ -6375,8 +6394,8 @@
       "mattpocock/skills": 189767,
       "affaan-m/ECC": 233695,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 50740
+      "pbakaus/impeccable": 50740,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-28",
@@ -6384,8 +6403,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 234209,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 51599
+      "pbakaus/impeccable": 51599,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-29",
@@ -6393,8 +6412,8 @@
       "mattpocock/skills": 193073,
       "affaan-m/ECC": 234862,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 52267
+      "pbakaus/impeccable": 52267,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-30",
@@ -6402,8 +6421,8 @@
       "mattpocock/skills": 194670,
       "affaan-m/ECC": 235616,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 52638
+      "pbakaus/impeccable": 52638,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-07-31",
@@ -6411,8 +6430,8 @@
       "mattpocock/skills": 196410,
       "affaan-m/ECC": 236265,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-01",
@@ -6420,8 +6439,8 @@
       "mattpocock/skills": 197905,
       "affaan-m/ECC": 236655,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-02",
@@ -6429,8 +6448,8 @@
       "mattpocock/skills": 199040,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 81256,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 81256
     },
     {
       "date": "2026-08-03",
@@ -6438,8 +6457,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 138209,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-04",
@@ -6447,8 +6466,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-05",
@@ -6456,8 +6475,8 @@
       "mattpocock/skills": 203375,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-06",
@@ -6465,8 +6484,8 @@
       "mattpocock/skills": 205085,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 82012,
-      "pbakaus/impeccable": 55851
+      "pbakaus/impeccable": 55851,
+      "addyosmani/agent-skills": 82012
     },
     {
       "date": "2026-08-07",
@@ -6474,8 +6493,8 @@
       "mattpocock/skills": 207207,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 82997,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 82997
     },
     {
       "date": "2026-08-08",
@@ -6483,8 +6502,8 @@
       "mattpocock/skills": 208835,
       "affaan-m/ECC": 238581,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 83909,
-      "pbakaus/impeccable": 56731
+      "pbakaus/impeccable": 56731,
+      "addyosmani/agent-skills": 83909
     },
     {
       "date": "2026-08-09",
@@ -6492,8 +6511,8 @@
       "mattpocock/skills": 210039,
       "affaan-m/ECC": 238818,
       "msitarzewski/agency-agents": 139680,
-      "addyosmani/agent-skills": 84576,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 84576
     },
     {
       "date": "2026-08-10",
@@ -6501,8 +6520,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 239027,
       "msitarzewski/agency-agents": 140712,
-      "addyosmani/agent-skills": 85154,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 85154
     },
     {
       "date": "2026-08-11",
@@ -6510,8 +6529,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 239254,
       "msitarzewski/agency-agents": 141846,
-      "addyosmani/agent-skills": 85749,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 85749
     },
     {
       "date": "2026-08-12",
@@ -6519,8 +6538,8 @@
       "mattpocock/skills": 213866,
       "affaan-m/ECC": 239489,
       "msitarzewski/agency-agents": 143280,
-      "addyosmani/agent-skills": 86239,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 86239
     },
     {
       "date": "2026-08-13",
@@ -6528,8 +6547,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 144595,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-14",
@@ -6537,8 +6556,8 @@
       "mattpocock/skills": 216440,
       "affaan-m/ECC": 239985,
       "msitarzewski/agency-agents": 145202,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-15",
@@ -6546,8 +6565,8 @@
       "mattpocock/skills": 217585,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-16",
@@ -6555,8 +6574,8 @@
       "mattpocock/skills": 218390,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-17",
@@ -6564,8 +6583,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-18",
@@ -6573,8 +6592,8 @@
       "mattpocock/skills": 220347,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-19",
@@ -6582,8 +6601,8 @@
       "mattpocock/skills": 221515,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-20",
@@ -6591,8 +6610,8 @@
       "mattpocock/skills": 223811,
       "affaan-m/ECC": 241194,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-21",
@@ -6600,8 +6619,8 @@
       "mattpocock/skills": 226519,
       "affaan-m/ECC": 241472,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 61084
+      "pbakaus/impeccable": 61084,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-22",
@@ -6609,8 +6628,8 @@
       "mattpocock/skills": 229509,
       "affaan-m/ECC": 241796,
       "msitarzewski/agency-agents": 147188,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 61390
+      "pbakaus/impeccable": 61390,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-23",
@@ -6618,8 +6637,8 @@
       "mattpocock/skills": 232059,
       "affaan-m/ECC": 242175,
       "msitarzewski/agency-agents": 147368,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-24",
@@ -6627,8 +6646,8 @@
       "mattpocock/skills": 233862,
       "affaan-m/ECC": 242558,
       "msitarzewski/agency-agents": 147626,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-25",
@@ -6636,8 +6655,8 @@
       "mattpocock/skills": 235398,
       "affaan-m/ECC": 242935,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 62247
+      "pbakaus/impeccable": 62247,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-26",
@@ -6645,8 +6664,8 @@
       "mattpocock/skills": 236732,
       "affaan-m/ECC": 243211,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 89765,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 89765
     },
     {
       "date": "2026-08-27",
@@ -6654,8 +6673,8 @@
       "mattpocock/skills": 238250,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 90114,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 90114
     },
     {
       "date": "2026-08-28",
@@ -6663,8 +6682,8 @@
       "mattpocock/skills": 239550,
       "affaan-m/ECC": 243830,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 90371,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 90371
     },
     {
       "date": "2026-08-29",
@@ -6672,8 +6691,8 @@
       "mattpocock/skills": 240356,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 63643
+      "pbakaus/impeccable": 63643,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-30",
@@ -6681,8 +6700,8 @@
       "mattpocock/skills": 241106,
       "affaan-m/ECC": 244307,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-08-31",
@@ -6690,8 +6709,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 244765,
       "msitarzewski/agency-agents": 149077,
-      "addyosmani/agent-skills": 90963,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 90963
     },
     {
       "date": "2026-09-01",
@@ -6699,8 +6718,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 245313,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-02",
@@ -6708,8 +6727,8 @@
       "mattpocock/skills": 244060,
       "affaan-m/ECC": 245798,
       "msitarzewski/agency-agents": 149539,
-      "addyosmani/agent-skills": 91490,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 91490
     },
     {
       "date": "2026-09-03",
@@ -6717,8 +6736,8 @@
       "mattpocock/skills": 245366,
       "affaan-m/ECC": 246401,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 65033
+      "pbakaus/impeccable": 65033,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-04",
@@ -6726,8 +6745,8 @@
       "mattpocock/skills": 247638,
       "affaan-m/ECC": 247273,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 65373
+      "pbakaus/impeccable": 65373,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-05",
@@ -6735,8 +6754,8 @@
       "mattpocock/skills": 250524,
       "affaan-m/ECC": 248576,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 92289,
-      "pbakaus/impeccable": 65630
+      "pbakaus/impeccable": 65630,
+      "addyosmani/agent-skills": 92289
     },
     {
       "date": "2026-09-06",
@@ -6744,8 +6763,8 @@
       "mattpocock/skills": 252768,
       "affaan-m/ECC": 249996,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 92459,
-      "pbakaus/impeccable": 65847
+      "pbakaus/impeccable": 65847,
+      "addyosmani/agent-skills": 92459
     },
     {
       "date": "2026-09-07",
@@ -6753,8 +6772,8 @@
       "mattpocock/skills": 254778,
       "affaan-m/ECC": 251498,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-08",
@@ -6762,8 +6781,8 @@
       "mattpocock/skills": 256176,
       "affaan-m/ECC": 252957,
       "msitarzewski/agency-agents": 150790,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-09",
@@ -6771,8 +6790,8 @@
       "mattpocock/skills": 257038,
       "affaan-m/ECC": 254388,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-10",
@@ -6780,8 +6799,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 255244,
       "msitarzewski/agency-agents": 151333,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-11",
@@ -6789,8 +6808,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 151563,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-12",
@@ -6798,8 +6817,8 @@
       "mattpocock/skills": 259845,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-13",
@@ -6807,8 +6826,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-14",
@@ -6816,8 +6835,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-15",
@@ -6825,8 +6844,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-16",
@@ -6834,8 +6853,8 @@
       "mattpocock/skills": 262935,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-17",
@@ -6843,8 +6862,8 @@
       "mattpocock/skills": 263697,
       "affaan-m/ECC": 260384,
       "msitarzewski/agency-agents": 152938,
-      "addyosmani/agent-skills": 95528,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 95528
     },
     {
       "date": "2026-09-18",
@@ -6852,8 +6871,8 @@
       "mattpocock/skills": 264583,
       "affaan-m/ECC": 261245,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 95921,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 95921
     },
     {
       "date": "2026-09-19",
@@ -6861,8 +6880,8 @@
       "mattpocock/skills": 265308,
       "affaan-m/ECC": 262125,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 96449,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 96449
     },
     {
       "date": "2026-09-20",
@@ -6870,8 +6889,8 @@
       "mattpocock/skills": 265898,
       "affaan-m/ECC": 263011,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 97111,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 97111
     },
     {
       "date": "2026-09-21",
@@ -6879,8 +6898,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 263863,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 97762,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 97762
     },
     {
       "date": "2026-09-22",
@@ -6888,8 +6907,8 @@
       "mattpocock/skills": 267226,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 154009,
-      "addyosmani/agent-skills": 98172,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 98172
     },
     {
       "date": "2026-09-23",
@@ -6897,8 +6916,8 @@
       "mattpocock/skills": 267921,
       "affaan-m/ECC": 265516,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-24",
@@ -6906,8 +6925,8 @@
       "mattpocock/skills": 268548,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 70391
+      "pbakaus/impeccable": 70391,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-25",
@@ -6915,8 +6934,8 @@
       "mattpocock/skills": 269171,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 70824
+      "pbakaus/impeccable": 70824,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-26",
@@ -6924,8 +6943,8 @@
       "mattpocock/skills": 269770,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 71236
+      "pbakaus/impeccable": 71236,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-27",
@@ -6933,8 +6952,8 @@
       "mattpocock/skills": 270313,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 71601
+      "pbakaus/impeccable": 71601,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-28",
@@ -6942,8 +6961,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-29",
@@ -6951,8 +6970,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-09-30",
@@ -6960,8 +6979,8 @@
       "mattpocock/skills": 272203,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 155365,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 72639
+      "pbakaus/impeccable": 72639,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-01",
@@ -6969,8 +6988,8 @@
       "mattpocock/skills": 273091,
       "affaan-m/ECC": 270264,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 73100
+      "pbakaus/impeccable": 73100,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-02",
@@ -6978,8 +6997,8 @@
       "mattpocock/skills": 274026,
       "affaan-m/ECC": 270760,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 73762
+      "pbakaus/impeccable": 73762,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-03",
@@ -6987,8 +7006,8 @@
       "mattpocock/skills": 274777,
       "affaan-m/ECC": 271429,
       "msitarzewski/agency-agents": 155830,
-      "addyosmani/agent-skills": 100564,
-      "pbakaus/impeccable": 74401
+      "pbakaus/impeccable": 74401,
+      "addyosmani/agent-skills": 100564
     },
     {
       "date": "2026-10-04",
@@ -6996,8 +7015,8 @@
       "mattpocock/skills": 275431,
       "affaan-m/ECC": 272335,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 100891,
-      "pbakaus/impeccable": 75427
+      "pbakaus/impeccable": 75427,
+      "addyosmani/agent-skills": 100891
     },
     {
       "date": "2026-10-05",
@@ -7005,8 +7024,8 @@
       "mattpocock/skills": 276291,
       "affaan-m/ECC": 273043,
       "msitarzewski/agency-agents": 156738,
-      "addyosmani/agent-skills": 101259,
-      "pbakaus/impeccable": 76410
+      "pbakaus/impeccable": 76410,
+      "addyosmani/agent-skills": 101259
     },
     {
       "date": "2026-10-06",
@@ -7014,8 +7033,8 @@
       "mattpocock/skills": 277201,
       "affaan-m/ECC": 273734,
       "msitarzewski/agency-agents": 157358,
-      "addyosmani/agent-skills": 101568,
-      "pbakaus/impeccable": 77156
+      "pbakaus/impeccable": 77156,
+      "addyosmani/agent-skills": 101568
     },
     {
       "date": "2026-10-07",
@@ -7023,8 +7042,8 @@
       "mattpocock/skills": 278295,
       "affaan-m/ECC": 274369,
       "msitarzewski/agency-agents": 157910,
-      "addyosmani/agent-skills": 102147,
-      "pbakaus/impeccable": 77790
+      "pbakaus/impeccable": 77790,
+      "addyosmani/agent-skills": 102147
     },
     {
       "date": "2026-10-08",
@@ -7032,8 +7051,8 @@
       "mattpocock/skills": 279878,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 158317,
-      "addyosmani/agent-skills": 102933,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 102933
     },
     {
       "date": "2026-10-09",
@@ -7041,8 +7060,8 @@
       "mattpocock/skills": 281335,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 158363,
-      "addyosmani/agent-skills": 103458,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 103458
     },
     {
       "date": "2026-10-10",
@@ -7050,8 +7069,8 @@
       "mattpocock/skills": 282972,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 104101,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 104101
     },
     {
       "date": "2026-10-11",
@@ -7059,8 +7078,8 @@
       "mattpocock/skills": 284690,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 104559,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 104559
     },
     {
       "date": "2026-10-12",
@@ -7068,8 +7087,8 @@
       "mattpocock/skills": 286513,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-13",
@@ -7077,8 +7096,8 @@
       "mattpocock/skills": 288259,
       "affaan-m/ECC": 278039,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-14",
@@ -7086,8 +7105,8 @@
       "mattpocock/skills": 289884,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 159920,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-15",
@@ -7095,8 +7114,8 @@
       "mattpocock/skills": 291436,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 160126,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-16",
@@ -7104,8 +7123,8 @@
       "mattpocock/skills": 292997,
       "affaan-m/ECC": 280487,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-17",
@@ -7113,8 +7132,8 @@
       "mattpocock/skills": 294167,
       "affaan-m/ECC": 281586,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-18",
@@ -7122,8 +7141,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 282578,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-19",
@@ -7131,8 +7150,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 283359,
       "msitarzewski/agency-agents": 161233,
-      "addyosmani/agent-skills": 108247,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 108247
     },
     {
       "date": "2026-10-20",
@@ -7140,8 +7159,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 161821,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 83288
+      "pbakaus/impeccable": 83288,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-21",
@@ -7149,8 +7168,8 @@
       "mattpocock/skills": 298808,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 162442,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 83913
+      "pbakaus/impeccable": 83913,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-22",
@@ -7158,8 +7177,8 @@
       "mattpocock/skills": 299982,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 162976,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 84499
+      "pbakaus/impeccable": 84499,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-23",
@@ -7167,8 +7186,8 @@
       "mattpocock/skills": 300988,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 163311,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 85044
+      "pbakaus/impeccable": 85044,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-24",
@@ -7176,8 +7195,8 @@
       "mattpocock/skills": 301867,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 85591
+      "pbakaus/impeccable": 85591,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-25",
@@ -7185,8 +7204,8 @@
       "mattpocock/skills": 302580,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 86499
+      "pbakaus/impeccable": 86499,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-26",
@@ -7194,8 +7213,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 288921,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 87853
+      "pbakaus/impeccable": 87853,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-27",
@@ -7203,8 +7222,8 @@
       "mattpocock/skills": 304167,
       "affaan-m/ECC": 289963,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 110850,
-      "pbakaus/impeccable": 89358
+      "pbakaus/impeccable": 89358,
+      "addyosmani/agent-skills": 110850
     },
     {
       "date": "2026-10-28",
@@ -7212,8 +7231,8 @@
       "mattpocock/skills": 304992,
       "affaan-m/ECC": 291006,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 111200,
-      "pbakaus/impeccable": 90799
+      "pbakaus/impeccable": 90799,
+      "addyosmani/agent-skills": 111200
     },
     {
       "date": "2026-10-29",
@@ -7221,8 +7240,8 @@
       "mattpocock/skills": 305877,
       "affaan-m/ECC": 291886,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 111499,
-      "pbakaus/impeccable": 93134
+      "pbakaus/impeccable": 93134,
+      "addyosmani/agent-skills": 111499
     },
     {
       "date": "2026-10-30",
@@ -7230,8 +7249,8 @@
       "mattpocock/skills": 306735,
       "affaan-m/ECC": 292797,
       "msitarzewski/agency-agents": 165207,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 95682
+      "pbakaus/impeccable": 95682,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-10-31",
@@ -7239,8 +7258,8 @@
       "mattpocock/skills": 307582,
       "affaan-m/ECC": 293472,
       "msitarzewski/agency-agents": 165533,
-      "addyosmani/agent-skills": 112026,
-      "pbakaus/impeccable": 97217
+      "pbakaus/impeccable": 97217,
+      "addyosmani/agent-skills": 112026
     },
     {
       "date": "2026-11-01",
@@ -7248,8 +7267,8 @@
       "mattpocock/skills": 308535,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 98427
+      "pbakaus/impeccable": 98427,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-02",
@@ -7257,8 +7276,8 @@
       "mattpocock/skills": 309379,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 99555
+      "pbakaus/impeccable": 99555,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-03",
@@ -7266,8 +7285,8 @@
       "mattpocock/skills": 310430,
       "affaan-m/ECC": 295799,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-04",
@@ -7275,8 +7294,8 @@
       "mattpocock/skills": 311671,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-05",
@@ -7284,8 +7303,8 @@
       "mattpocock/skills": 313608,
       "affaan-m/ECC": 297353,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-06",
@@ -7293,8 +7312,8 @@
       "mattpocock/skills": 315550,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 104101
+      "pbakaus/impeccable": 104101,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-07",
@@ -7302,8 +7321,8 @@
       "mattpocock/skills": 316866,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-08",
@@ -7311,8 +7330,8 @@
       "mattpocock/skills": 317843,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 167139,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-09",
@@ -7320,8 +7339,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 167341,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-10",
@@ -7329,8 +7348,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 167540,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-11",
@@ -7338,8 +7357,8 @@
       "mattpocock/skills": 321112,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 115289,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 115289
     },
     {
       "date": "2026-11-12",
@@ -7347,8 +7366,8 @@
       "mattpocock/skills": 322207,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 116099,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 116099
     },
     {
       "date": "2026-11-13",
@@ -7356,8 +7375,8 @@
       "mattpocock/skills": 323150,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 116790,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 116790
     },
     {
       "date": "2026-11-14",
@@ -7365,8 +7384,8 @@
       "mattpocock/skills": 323906,
       "affaan-m/ECC": 302526,
       "msitarzewski/agency-agents": 168178,
-      "addyosmani/agent-skills": 117206,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 117206
     },
     {
       "date": "2026-11-15",
@@ -7374,8 +7393,8 @@
       "mattpocock/skills": 324570,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 168389,
-      "addyosmani/agent-skills": 117628,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 117628
     },
     {
       "date": "2026-11-16",
@@ -7383,8 +7402,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-17",
@@ -7392,8 +7411,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": 304785,
       "msitarzewski/agency-agents": 168882,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-18",
@@ -7401,8 +7420,8 @@
       "mattpocock/skills": 326909,
       "affaan-m/ECC": 305740,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": 112361
+      "pbakaus/impeccable": 112361,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-19",
@@ -7410,8 +7429,8 @@
       "mattpocock/skills": 327594,
       "affaan-m/ECC": 306703,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-20",
@@ -7419,8 +7438,8 @@
       "mattpocock/skills": 328297,
       "affaan-m/ECC": 307383,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-21",
@@ -7428,8 +7447,8 @@
       "mattpocock/skills": 329098,
       "affaan-m/ECC": 307945,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-22",
@@ -7437,8 +7456,8 @@
       "mattpocock/skills": 329863,
       "affaan-m/ECC": 308457,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-23",
@@ -7446,8 +7465,8 @@
       "mattpocock/skills": 331029,
       "affaan-m/ECC": 309283,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-24",
@@ -7455,8 +7474,8 @@
       "mattpocock/skills": 331674,
       "affaan-m/ECC": 309764,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-25",
@@ -7464,8 +7483,8 @@
       "mattpocock/skills": 332384,
       "affaan-m/ECC": 310329,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-26",
@@ -7473,8 +7492,8 @@
       "mattpocock/skills": 333056,
       "affaan-m/ECC": 310846,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-27",
@@ -7482,8 +7501,8 @@
       "mattpocock/skills": 333769,
       "affaan-m/ECC": 311412,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-28",
@@ -7491,8 +7510,8 @@
       "mattpocock/skills": 334380,
       "affaan-m/ECC": 311993,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-29",
@@ -7500,8 +7519,8 @@
       "mattpocock/skills": 334936,
       "affaan-m/ECC": 312593,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-11-30",
@@ -7509,8 +7528,8 @@
       "mattpocock/skills": 336257,
       "affaan-m/ECC": 313480,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-01",
@@ -7518,8 +7537,8 @@
       "mattpocock/skills": 336861,
       "affaan-m/ECC": 314164,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-02",
@@ -7527,8 +7546,8 @@
       "mattpocock/skills": 337809,
       "affaan-m/ECC": 315205,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-03",
@@ -7536,8 +7555,8 @@
       "mattpocock/skills": 338593,
       "affaan-m/ECC": 315912,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-04",
@@ -7545,8 +7564,8 @@
       "mattpocock/skills": 338981,
       "affaan-m/ECC": 316264,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 122549,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 122549
     },
     {
       "date": "2026-12-05",
@@ -7554,8 +7573,8 @@
       "mattpocock/skills": 339737,
       "affaan-m/ECC": 316682,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 122708,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 122708
     },
     {
       "date": "2026-12-06",
@@ -7563,8 +7582,8 @@
       "mattpocock/skills": 340645,
       "affaan-m/ECC": 317238,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-07",
@@ -7572,8 +7591,8 @@
       "mattpocock/skills": 341445,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-08",
@@ -7581,8 +7600,8 @@
       "mattpocock/skills": 342416,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-09",
@@ -7590,8 +7609,8 @@
       "mattpocock/skills": 343237,
       "affaan-m/ECC": 319806,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-10",
@@ -7599,8 +7618,8 @@
       "mattpocock/skills": 344064,
       "affaan-m/ECC": 320587,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 123892,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 123892
     },
     {
       "date": "2026-12-11",
@@ -7608,8 +7627,8 @@
       "mattpocock/skills": 344808,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-12",
@@ -7617,8 +7636,8 @@
       "mattpocock/skills": 345380,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
-      "addyosmani/agent-skills": 124298,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 124298
     },
     {
       "date": "2026-12-13",
@@ -7626,8 +7645,8 @@
       "mattpocock/skills": null,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 174659,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-14",
@@ -7635,8 +7654,8 @@
       "mattpocock/skills": 346794,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 175353,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-15",
@@ -7644,8 +7663,8 @@
       "mattpocock/skills": 348042,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 175774,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-16",
@@ -7653,8 +7672,8 @@
       "mattpocock/skills": 348916,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 176290,
-      "addyosmani/agent-skills": null,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
     },
     {
       "date": "2026-12-17",
@@ -7662,8 +7681,8 @@
       "mattpocock/skills": 349853,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 176512,
-      "addyosmani/agent-skills": 125332,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 125332
     },
     {
       "date": "2026-12-18",
@@ -7671,8 +7690,17 @@
       "mattpocock/skills": 351040,
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": 176687,
-      "addyosmani/agent-skills": 125510,
-      "pbakaus/impeccable": null
+      "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": 125510
+    },
+    {
+      "date": "2026-12-19",
+      "obra/superpowers": 340498,
+      "mattpocock/skills": 352156,
+      "affaan-m/ECC": null,
+      "msitarzewski/agency-agents": null,
+      "pbakaus/impeccable": 128184,
+      "addyosmani/agent-skills": null
     }
   ]
 }

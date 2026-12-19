@@ -1,7 +1,392 @@
 {
   "snapshots": [
     {
-      "date": "2026-12-18T03:49:45.811Z",
+      "date": "2026-12-19T03:45:00.737Z",
+      "repos": [
+        {
+          "owner": "stablyai",
+          "name": "orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 194733,
+          "forks": 12589,
+          "starsToday": 2729,
+          "growth": 2729,
+          "rank": 7,
+          "url": "https://github.com/stablyai/orca",
+          "fetchedAt": "2026-12-19T03:45:02.301Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mattpocock",
+          "name": "skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 352156,
+          "forks": 29854,
+          "starsToday": 1243,
+          "growth": 1243,
+          "rank": 1,
+          "url": "https://github.com/mattpocock/skills",
+          "fetchedAt": "2026-12-19T03:45:02.191Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "shanraisshan",
+          "name": "claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars": 73668,
+          "forks": 7150,
+          "starsToday": 1184,
+          "growth": 1184,
+          "rank": 1,
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "fetchedAt": "2026-12-19T03:45:01.759Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "morluto",
+          "name": "rea",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+          "language": "TypeScript",
+          "stars": 504064,
+          "forks": 120559,
+          "starsToday": 1163,
+          "growth": 1163,
+          "rank": 3,
+          "url": "https://github.com/morluto/rea",
+          "fetchedAt": "2026-12-19T03:45:02.301Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "openai",
+          "name": "plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 12052,
+          "forks": 1412,
+          "starsToday": 1136,
+          "growth": 1136,
+          "rank": 1,
+          "url": "https://github.com/openai/plugins",
+          "fetchedAt": "2026-12-19T03:45:01.792Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "commaai",
+          "name": "openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars": 65873,
+          "forks": 11620,
+          "starsToday": 719,
+          "growth": 719,
+          "rank": 2,
+          "url": "https://github.com/commaai/openpilot",
+          "fetchedAt": "2026-12-19T03:45:01.909Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "google-gemini",
+          "name": "gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "stars": 6628,
+          "forks": 681,
+          "starsToday": 718,
+          "growth": 718,
+          "rank": 1,
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "fetchedAt": "2026-12-19T03:45:01.909Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "obra",
+          "name": "superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 340498,
+          "forks": 30304,
+          "starsToday": 712,
+          "growth": 712,
+          "rank": 2,
+          "url": "https://github.com/obra/superpowers",
+          "fetchedAt": "2026-12-19T03:45:02.191Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Leonxlnx",
+          "name": "cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 4164,
+          "forks": 286,
+          "starsToday": 677,
+          "growth": 677,
+          "rank": 1,
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "fetchedAt": "2026-12-19T03:45:02.301Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "0x4m4",
+          "name": "hexstrike-ai",
+          "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "language": "Python",
+          "stars": 15316,
+          "forks": 3225,
+          "starsToday": 654,
+          "growth": 654,
+          "rank": 8,
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "fetchedAt": "2026-12-19T03:45:01.910Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Leonxlnx",
+          "name": "taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "language": "JavaScript",
+          "stars": 131063,
+          "forks": 8896,
+          "starsToday": 620,
+          "growth": 620,
+          "rank": 2,
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "fetchedAt": "2026-12-19T03:45:01.792Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "yikart",
+          "name": "AiToEarn",
+          "description": "Let's use AI to Earn!",
+          "language": "TypeScript",
+          "stars": 30339,
+          "forks": 5165,
+          "starsToday": 481,
+          "growth": 481,
+          "rank": 6,
+          "url": "https://github.com/yikart/AiToEarn",
+          "fetchedAt": "2026-12-19T03:45:02.301Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "pbakaus",
+          "name": "impeccable",
+          "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "language": "Rust",
+          "stars": 128184,
+          "forks": 7828,
+          "starsToday": 418,
+          "growth": 418,
+          "rank": 2,
+          "url": "https://github.com/pbakaus/impeccable",
+          "fetchedAt": "2026-12-19T03:45:02.091Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "anomalyco",
+          "name": "opencode",
+          "description": "The open source coding agent.",
+          "language": "Rust",
+          "stars": 234278,
+          "forks": 32211,
+          "starsToday": 398,
+          "growth": 398,
+          "rank": 9,
+          "url": "https://github.com/anomalyco/opencode",
+          "fetchedAt": "2026-12-19T03:45:02.091Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "yetone",
+          "name": "magpie",
+          "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+          "language": "Go",
+          "stars": 50256,
+          "forks": 4749,
+          "starsToday": 332,
+          "growth": 332,
+          "rank": 18,
+          "url": "https://github.com/yetone/magpie",
+          "fetchedAt": "2026-12-19T03:45:02.214Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "aquasecurity",
+          "name": "trivy",
+          "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "language": "Go",
+          "stars": 41127,
+          "forks": 1092,
+          "starsToday": 323,
+          "growth": 323,
+          "rank": 1,
+          "url": "https://github.com/aquasecurity/trivy",
+          "fetchedAt": "2026-12-19T03:45:02.212Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "open-saas-directory",
+          "name": "awesome-native-macosx-apps",
+          "description": "Discover the best mac apps",
+          "language": "Shell",
+          "stars": 2825,
+          "forks": 352,
+          "starsToday": 315,
+          "growth": 315,
+          "rank": 4,
+          "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+          "fetchedAt": "2026-12-19T03:45:02.191Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "danieldaeschle",
+          "name": "rusty-teams",
+          "description": "A fast, native Microsoft Teams chat client.",
+          "language": "Rust",
+          "stars": 3262,
+          "forks": 347,
+          "starsToday": 283,
+          "growth": 283,
+          "rank": 13,
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "fetchedAt": "2026-12-19T03:45:02.092Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "seemoo-lab",
+          "name": "openhaystack",
+          "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+          "language": "Swift",
+          "stars": 14690,
+          "forks": 743,
+          "starsToday": 245,
+          "growth": 245,
+          "rank": 8,
+          "url": "https://github.com/seemoo-lab/openhaystack",
+          "fetchedAt": "2026-12-19T03:45:01.846Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "garrytan",
+          "name": "gstack",
+          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+          "language": "TypeScript",
+          "stars": 144881,
+          "forks": 21473,
+          "starsToday": 224,
+          "growth": 224,
+          "rank": 9,
+          "url": "https://github.com/garrytan/gstack",
+          "fetchedAt": "2026-12-19T03:45:02.301Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "gofiber",
+          "name": "fiber",
+          "description": "⚡️ Express inspired web framework written in Go",
+          "language": "Go",
+          "stars": 41092,
+          "forks": 2257,
+          "starsToday": 209,
+          "growth": 209,
+          "rank": 2,
+          "url": "https://github.com/gofiber/fiber",
+          "fetchedAt": "2026-12-19T03:45:02.212Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "ardia-browser",
+          "name": "ardia",
+          "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+          "language": "Rust",
+          "stars": 4799,
+          "forks": 628,
+          "starsToday": 185,
+          "growth": 185,
+          "rank": 3,
+          "url": "https://github.com/ardia-browser/ardia",
+          "fetchedAt": "2026-12-19T03:45:02.091Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Ryze-AI-Adgent",
+          "name": "open-seo-mcp-claude-skills",
+          "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+          "language": "Shell",
+          "stars": 12675,
+          "forks": 427,
+          "starsToday": 184,
+          "growth": 184,
+          "rank": 7,
+          "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+          "fetchedAt": "2026-12-19T03:45:02.191Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "maboloshi",
+          "name": "github-chinese",
+          "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+          "language": "JavaScript",
+          "stars": 41418,
+          "forks": 2258,
+          "starsToday": 162,
+          "growth": 162,
+          "rank": 3,
+          "url": "https://github.com/maboloshi/github-chinese",
+          "fetchedAt": "2026-12-19T03:45:01.792Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "longbridge",
+          "name": "nsh",
+          "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+          "language": "Rust",
+          "stars": 5111,
+          "forks": 439,
+          "starsToday": 155,
+          "growth": 155,
+          "rank": 6,
+          "url": "https://github.com/longbridge/nsh",
+          "fetchedAt": "2026-12-19T03:45:02.091Z",
+          "source": "github-trending"
+        }
+      ],
+      "insights": {
+        "risingStar": {
+          "owner": "stablyai",
+          "name": "orca",
+          "growth": 2729
+        },
+        "topLanguages": [
+          {
+            "language": "TypeScript",
+            "count": 5
+          },
+          {
+            "language": "Rust",
+            "count": 5
+          },
+          {
+            "language": "Shell",
+            "count": 4
+          },
+          {
+            "language": "JavaScript",
+            "count": 3
+          },
+          {
+            "language": "Python",
+            "count": 3
+          }
+        ],
+        "totalStars": 2455152
+      }
+    },
+    {
+      "date": "2026-12-18T03:49:47.271Z",
       "repos": [
         {
           "owner": "heygen-com",
@@ -106646,5 +107031,5 @@
       }
     }
   ],
-  "lastUpdate": "2026-12-18T03:49:45.811Z"
+  "lastUpdate": "2026-12-19T03:45:00.737Z"
 }
