@@ -1,7 +1,392 @@
 {
   "snapshots": [
     {
-      "date": "2026-12-19T03:45:00.737Z",
+      "date": "2026-12-20T03:31:12.369Z",
+      "repos": [
+        {
+          "owner": "Leonxlnx",
+          "name": "cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 5465,
+          "forks": 350,
+          "starsToday": 1319,
+          "growth": 1319,
+          "rank": 1,
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "fetchedAt": "2026-12-20T03:31:13.642Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "mattpocock",
+          "name": "skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "language": "Shell",
+          "stars": 353149,
+          "forks": 29935,
+          "starsToday": 1170,
+          "growth": 1170,
+          "rank": 1,
+          "url": "https://github.com/mattpocock/skills",
+          "fetchedAt": "2026-12-20T03:31:13.558Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "shanraisshan",
+          "name": "claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "stars": 74117,
+          "forks": 7178,
+          "starsToday": 668,
+          "growth": 668,
+          "rank": 1,
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "fetchedAt": "2026-12-20T03:31:13.081Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "fastrepl",
+          "name": "anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "stars": 11147,
+          "forks": 907,
+          "starsToday": 595,
+          "growth": 595,
+          "rank": 1,
+          "url": "https://github.com/fastrepl/anarlog",
+          "fetchedAt": "2026-12-20T03:31:13.717Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "obra",
+          "name": "superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 340943,
+          "forks": 30339,
+          "starsToday": 511,
+          "growth": 511,
+          "rank": 3,
+          "url": "https://github.com/obra/superpowers",
+          "fetchedAt": "2026-12-20T03:31:13.558Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "google-gemini",
+          "name": "gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "stars": 7152,
+          "forks": 721,
+          "starsToday": 464,
+          "growth": 464,
+          "rank": 6,
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "fetchedAt": "2026-12-20T03:31:13.465Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Leonxlnx",
+          "name": "taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "language": "JavaScript",
+          "stars": 131396,
+          "forks": 8929,
+          "starsToday": 386,
+          "growth": 386,
+          "rank": 2,
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "fetchedAt": "2026-12-20T03:31:13.388Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "commaai",
+          "name": "openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "stars": 66238,
+          "forks": 11642,
+          "starsToday": 382,
+          "growth": 382,
+          "rank": 3,
+          "url": "https://github.com/commaai/openpilot",
+          "fetchedAt": "2026-12-20T03:31:13.464Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "openai",
+          "name": "plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "stars": 12294,
+          "forks": 1443,
+          "starsToday": 355,
+          "growth": 355,
+          "rank": 3,
+          "url": "https://github.com/openai/plugins",
+          "fetchedAt": "2026-12-20T03:31:13.388Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "google",
+          "name": "GNM",
+          "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "language": "Python",
+          "stars": 3067,
+          "forks": 290,
+          "starsToday": 351,
+          "growth": 351,
+          "rank": 1,
+          "url": "https://github.com/google/GNM",
+          "fetchedAt": "2026-12-20T03:31:13.464Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "anomalyco",
+          "name": "opencode",
+          "description": "The open source coding agent.",
+          "language": "Rust",
+          "stars": 234566,
+          "forks": 32268,
+          "starsToday": 345,
+          "growth": 345,
+          "rank": 2,
+          "url": "https://github.com/anomalyco/opencode",
+          "fetchedAt": "2026-12-20T03:31:13.717Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "unitycatalog",
+          "name": "unitycatalog",
+          "description": "Open, Multi-modal Catalog for Data & AI",
+          "language": "Java",
+          "stars": 4243,
+          "forks": 777,
+          "starsToday": 340,
+          "growth": 340,
+          "rank": 1,
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "fetchedAt": "2026-12-20T03:31:13.693Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "NVIDIA",
+          "name": "physicsnemo",
+          "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+          "language": "Python",
+          "stars": 4156,
+          "forks": 909,
+          "starsToday": 304,
+          "growth": 304,
+          "rank": 4,
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "fetchedAt": "2026-12-20T03:31:13.464Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "0x4m4",
+          "name": "hexstrike-ai",
+          "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "language": "Python",
+          "stars": 15812,
+          "forks": 3280,
+          "starsToday": 299,
+          "growth": 299,
+          "rank": 5,
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "fetchedAt": "2026-12-20T03:31:13.464Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "Ryze-AI-Adgent",
+          "name": "open-seo-mcp-claude-skills",
+          "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+          "language": "Shell",
+          "stars": 12931,
+          "forks": 428,
+          "starsToday": 279,
+          "growth": 279,
+          "rank": 9,
+          "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+          "fetchedAt": "2026-12-20T03:31:13.559Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "yetone",
+          "name": "magpie",
+          "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+          "language": "Go",
+          "stars": 50520,
+          "forks": 4784,
+          "starsToday": 265,
+          "growth": 265,
+          "rank": 13,
+          "url": "https://github.com/yetone/magpie",
+          "fetchedAt": "2026-12-20T03:31:13.771Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "yikart",
+          "name": "AiToEarn",
+          "description": "Let's use AI to Earn!",
+          "language": "TypeScript",
+          "stars": 30539,
+          "forks": 5197,
+          "starsToday": 233,
+          "growth": 233,
+          "rank": 5,
+          "url": "https://github.com/yikart/AiToEarn",
+          "fetchedAt": "2026-12-20T03:31:13.643Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "aquasecurity",
+          "name": "trivy",
+          "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "language": "Go",
+          "stars": 41219,
+          "forks": 1101,
+          "starsToday": 219,
+          "growth": 219,
+          "rank": 1,
+          "url": "https://github.com/aquasecurity/trivy",
+          "fetchedAt": "2026-12-20T03:31:13.769Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "p-e-w",
+          "name": "heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "language": "Python",
+          "stars": 47989,
+          "forks": 10410,
+          "starsToday": 212,
+          "growth": 212,
+          "rank": 13,
+          "url": "https://github.com/p-e-w/heretic",
+          "fetchedAt": "2026-12-20T03:31:13.466Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "ahujasid",
+          "name": "mcp-for-blender",
+          "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+          "language": "Python",
+          "stars": 40129,
+          "forks": 3774,
+          "starsToday": 205,
+          "growth": 205,
+          "rank": 14,
+          "url": "https://github.com/ahujasid/mcp-for-blender",
+          "fetchedAt": "2026-12-20T03:31:13.466Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "FortoGraphy",
+          "name": "prism-download-manager",
+          "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+          "language": "Rust",
+          "stars": 5902,
+          "forks": 328,
+          "starsToday": 199,
+          "growth": 199,
+          "rank": 7,
+          "url": "https://github.com/FortoGraphy/prism-download-manager",
+          "fetchedAt": "2026-12-20T03:31:13.717Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "westpoint-io",
+          "name": "mimik",
+          "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+          "language": "TypeScript",
+          "stars": 2721,
+          "forks": 285,
+          "starsToday": 176,
+          "growth": 176,
+          "rank": 7,
+          "url": "https://github.com/westpoint-io/mimik",
+          "fetchedAt": "2026-12-20T03:31:13.643Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "JuliusBrussee",
+          "name": "caveman",
+          "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+          "language": "Go",
+          "stars": 127682,
+          "forks": 7494,
+          "starsToday": 168,
+          "growth": 168,
+          "rank": 12,
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "fetchedAt": "2026-12-20T03:31:13.771Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "immich-app",
+          "name": "immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "stars": 122379,
+          "forks": 7958,
+          "starsToday": 165,
+          "growth": 165,
+          "rank": 2,
+          "url": "https://github.com/immich-app/immich",
+          "fetchedAt": "2026-12-20T03:31:13.642Z",
+          "source": "github-trending"
+        },
+        {
+          "owner": "deepseek-ai",
+          "name": "3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "stars": 10894,
+          "forks": 1223,
+          "starsToday": 158,
+          "growth": 158,
+          "rank": 4,
+          "url": "https://github.com/deepseek-ai/3FS",
+          "fetchedAt": "2026-12-20T03:31:13.824Z",
+          "source": "github-trending"
+        }
+      ],
+      "insights": {
+        "risingStar": {
+          "owner": "Leonxlnx",
+          "name": "cinetic",
+          "growth": 1319
+        },
+        "topLanguages": [
+          {
+            "language": "Python",
+            "count": 7
+          },
+          {
+            "language": "TypeScript",
+            "count": 4
+          },
+          {
+            "language": "Shell",
+            "count": 3
+          },
+          {
+            "language": "Rust",
+            "count": 3
+          },
+          {
+            "language": "Go",
+            "count": 3
+          }
+        ],
+        "totalStars": 1756650
+      }
+    },
+    {
+      "date": "2026-12-19T03:45:02.301Z",
       "repos": [
         {
           "owner": "stablyai",
@@ -107031,5 +107416,5 @@
       }
     }
   ],
-  "lastUpdate": "2026-12-19T03:45:00.737Z"
+  "lastUpdate": "2026-12-20T03:31:12.369Z"
 }

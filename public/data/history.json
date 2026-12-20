@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T03:45:02.361Z",
+  "generatedAt": "2026-12-20T03:31:14.002Z",
   "firstDate": "2026-03-17",
-  "lastDate": "2026-12-19",
-  "days": 278,
-  "uniqueRepos": 1034,
-  "latestTotalStars": 2455152,
+  "lastDate": "2026-12-20",
+  "days": 279,
+  "uniqueRepos": 1041,
+  "latestTotalStars": 1756650,
   "series": [
     {
       "date": "2026-03-17",
@@ -1951,6 +1951,13 @@
       "totalStars": 2455152,
       "totalGrowth": 15469,
       "topLanguage": "TypeScript"
+    },
+    {
+      "date": "2026-12-20",
+      "repos": 25,
+      "totalStars": 1756650,
+      "totalGrowth": 9768,
+      "topLanguage": "Python"
     }
   ],
   "topRepos": [
@@ -1959,12 +1966,12 @@
       "owner": "obra",
       "name": "superpowers",
       "language": "Shell",
-      "appearances": 234,
+      "appearances": 235,
       "firstDate": "2026-03-17",
-      "lastDate": "2026-12-19",
+      "lastDate": "2026-12-20",
       "starsFirst": 90406,
-      "starsLast": 340498,
-      "starGrowth": 250092,
+      "starsLast": 340943,
+      "starGrowth": 250537,
       "points": [
         {
           "date": "2026-03-17",
@@ -2901,6 +2908,10 @@
         {
           "date": "2026-12-19",
           "stars": 340498
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 340943
         }
       ]
     },
@@ -2909,12 +2920,12 @@
       "owner": "mattpocock",
       "name": "skills",
       "language": "Shell",
-      "appearances": 196,
+      "appearances": 197,
       "firstDate": "2026-04-05",
-      "lastDate": "2026-12-19",
+      "lastDate": "2026-12-20",
       "starsFirst": 11950,
-      "starsLast": 352156,
-      "starGrowth": 340206,
+      "starsLast": 353149,
+      "starGrowth": 341199,
       "points": [
         {
           "date": "2026-04-05",
@@ -3699,6 +3710,10 @@
         {
           "date": "2026-12-19",
           "stars": 352156
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 353149
         }
       ]
     },
@@ -7700,6 +7715,15 @@
       "affaan-m/ECC": null,
       "msitarzewski/agency-agents": null,
       "pbakaus/impeccable": 128184,
+      "addyosmani/agent-skills": null
+    },
+    {
+      "date": "2026-12-20",
+      "obra/superpowers": 340943,
+      "mattpocock/skills": 353149,
+      "affaan-m/ECC": null,
+      "msitarzewski/agency-agents": null,
+      "pbakaus/impeccable": null,
       "addyosmani/agent-skills": null
     }
   ]
