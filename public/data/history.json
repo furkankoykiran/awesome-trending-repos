@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T03:50:51.326Z",
+  "generatedAt": "2026-12-22T05:25:14.236Z",
   "firstDate": "2026-03-17",
-  "lastDate": "2026-12-21",
-  "days": 280,
-  "uniqueRepos": 1046,
-  "latestTotalStars": 1671760,
+  "lastDate": "2026-12-22",
+  "days": 281,
+  "uniqueRepos": 1049,
+  "latestTotalStars": 1468630,
   "series": [
     {
       "date": "2026-03-17",
@@ -1965,6 +1965,13 @@
       "totalStars": 1671760,
       "totalGrowth": 13245,
       "topLanguage": "Python"
+    },
+    {
+      "date": "2026-12-22",
+      "repos": 25,
+      "totalStars": 1468630,
+      "totalGrowth": 20766,
+      "topLanguage": "Python"
     }
   ],
   "topRepos": [
@@ -2931,12 +2938,12 @@
       "owner": "mattpocock",
       "name": "skills",
       "language": "Shell",
-      "appearances": 198,
+      "appearances": 199,
       "firstDate": "2026-04-05",
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "starsFirst": 11950,
-      "starsLast": 353962,
-      "starGrowth": 342012,
+      "starsLast": 354822,
+      "starGrowth": 342872,
       "points": [
         {
           "date": "2026-04-05",
@@ -3729,6 +3736,10 @@
         {
           "date": "2026-12-21",
           "stars": 353962
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 354822
         }
       ]
     },
@@ -3737,12 +3748,12 @@
       "owner": "affaan-m",
       "name": "ECC",
       "language": "JavaScript",
-      "appearances": 110,
+      "appearances": 111,
       "firstDate": "2026-05-26",
-      "lastDate": "2026-12-21",
+      "lastDate": "2026-12-22",
       "starsFirst": 192345,
-      "starsLast": 325823,
-      "starGrowth": 133478,
+      "starsLast": 326412,
+      "starGrowth": 134067,
       "points": [
         {
           "date": "2026-05-26",
@@ -4183,6 +4194,10 @@
         {
           "date": "2026-12-21",
           "stars": 325823
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 326412
         }
       ]
     },
@@ -4585,12 +4600,12 @@
       "owner": "pbakaus",
       "name": "impeccable",
       "language": "Rust",
-      "appearances": 78,
+      "appearances": 79,
       "firstDate": "2026-03-23",
-      "lastDate": "2026-12-19",
+      "lastDate": "2026-12-22",
       "starsFirst": 12334,
-      "starsLast": 128184,
-      "starGrowth": 115850,
+      "starsLast": 129368,
+      "starGrowth": 117034,
       "points": [
         {
           "date": "2026-03-23",
@@ -4903,6 +4918,10 @@
         {
           "date": "2026-12-19",
           "stars": 128184
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 129368
         }
       ]
     },
@@ -7752,6 +7771,15 @@
       "affaan-m/ECC": 325823,
       "msitarzewski/agency-agents": null,
       "pbakaus/impeccable": null,
+      "addyosmani/agent-skills": null
+    },
+    {
+      "date": "2026-12-22",
+      "obra/superpowers": null,
+      "mattpocock/skills": 354822,
+      "affaan-m/ECC": 326412,
+      "msitarzewski/agency-agents": null,
+      "pbakaus/impeccable": 129368,
       "addyosmani/agent-skills": null
     }
   ]
